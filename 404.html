@@ -4,8 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Page affichée par l'hébergeur pour toute adresse inconnue, à n'importe quelle profondeur :
-         la balise base fait partir tous les liens relatifs de la racine du site. -->
-    <base href="/">
+         la balise base (écrite ci-dessous) fait partir tous les liens relatifs de la racine du site. -->
+    <script>
+        // Sur Netlify le site est à la racine ; sur GitHub Pages il est dans /nom-du-depot/.
+        (function () { var p = location.hostname.endsWith('github.io') ? '/' + location.pathname.split('/')[1] + '/' : '/';
+          document.write('<base href="' + p + '">'); })();
+    </script>
     <title>Page introuvable - Carnet de Voyage</title>
     <meta name="robots" content="noindex">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
