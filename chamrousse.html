@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnet de Voyage - Chamrousse</title>
+    <meta name="description" content="Chamrousse, entre héritage et résilience : analyse de la transition d'une station de ski face à l'urgence climatique et économique.">
+    <meta property="og:title" content="Chamrousse : entre héritage et résilience">
+    <meta property="og:description" content="Carnet de voyage : la station de Chamrousse face au défi climatique et à la diversification 4 saisons.">
+    <meta property="og:image" content="assets/images/IMG_0985.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+    <script>try { if (localStorage.getItem('carnet-theme') === 'nuit') document.documentElement.classList.add('nuit'); } catch (e) {}</script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="preload" as="image" href="assets/images/hero/IMG_0985-800.webp" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/hero/IMG_0985.webp" media="(min-width: 768px)" fetchpriority="high">
+    <!-- Image d'en-tête : version légère sur téléphone -->
+    <style>.hero-src { background-image: url('assets/images/hero/IMG_0985-800.webp'); } @media (min-width: 768px) { .hero-src { background-image: url('assets/images/hero/IMG_0985.webp'); } }</style>
+    <link rel="stylesheet" href="css/style.css?v=20261204j">
+    <link rel="stylesheet" href="css/tailwind.css?v=20261204j">
+</head>
+<body class="antialiased flex flex-col min-h-screen" data-page="carnets">
+
+    <div id="reading-progress" aria-hidden="true"></div>
+    <div id="site-header"></div>
+
+    <!-- Hero Section -->
+    <header data-fx="snow" class="parallax overflow-hidden h-[85vh] min-h-[520px] flex items-center justify-center relative">
+        <div class="hero-bg" aria-hidden="true"><div class="hero-bg-img hero-src"></div></div>
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="relative z-10 text-center px-4" data-aos="fade-up" data-aos-duration="1500">
+            <span class="text-white text-sm uppercase tracking-widest font-semibold mb-4 block">Carnet de Voyage • Massif de Belledonne</span>
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">Chamrousse :<br>entre héritage<br>et résilience</h1>
+            <p class="text-lg md:text-xl text-gray-200 max-w-2xl mx-auto mb-10 font-light">Une analyse approfondie de la transition d'une station face à l'urgence climatique et économique.</p>
+            <a href="#sommaire" class="inline-block bg-white text-gray-900 font-semibold px-8 py-3 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                Commencer le voyage <i class="fas fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce" aria-hidden="true">
+            <i class="fas fa-chevron-down text-white text-2xl"></i>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 py-16 w-full flex-grow">
+
+        <!-- Schéma 3D interactif : mis en avant, en premier dans le carnet -->
+        <section id="schema-3d" class="mb-16 md:mb-24 scroll-mt-24">
+            <div class="text-center mb-8" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-sm tracking-wide mb-2"><i class="fas fa-cube mr-2"></i>Schéma interactif 3D</div>
+                <h2 class="text-3xl md:text-4xl text-gray-800 mb-3">De Grenoble aux sommets : la neige en sursis</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Le massif reconstitué en 3D, de la cuvette grenobloise à la Croix de Chamrousse. Cliquez sur les numéros, passez en été et faites monter le réchauffement pour voir la limite de la neige grimper.</p>
+            </div>
+            <div id="scene" class="grid lg:grid-cols-3 gap-6 items-start">
+                <div class="lg:col-span-2">
+                    <div data-scene-stage class="scene-stage h-[380px] sm:h-[460px] md:h-[540px] rounded-2xl shadow-lg border border-gray-100 bg-gradient-to-b from-slate-100 to-slate-200">
+                        <div data-scene-toolbar class="absolute top-3 left-3 right-3 z-10 flex flex-wrap gap-2"></div>
+                        <p class="absolute bottom-3 left-3 z-10 text-xs text-gray-500 bg-white/80 rounded-full px-3 py-1 pointer-events-none"><i class="fas fa-hand-pointer mr-1" aria-hidden="true"></i>Glissez pour tourner, pincez ou utilisez la molette pour zoomer</p>
+                    </div>
+                    <div data-scene-below class="mt-4 space-y-3"></div>
+                    <p class="mt-3 text-xs text-gray-400 italic">Relief stylisé, échelle verticale exagérée. La limite de la neige part d'un jour d'hiver type (1 200 m) et monte d'environ 150 m par degré : une illustration pédagogique, pas une prévision.</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-4">
+                    <h3 class="text-xs uppercase tracking-widest font-bold text-gray-500 mb-2 px-2">Points à explorer</h3>
+                    <ol data-scene-list class="space-y-1 mb-4"></ol>
+                    <div data-scene-detail class="hidden border-t border-gray-100 pt-4 px-2" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="text-center mb-16" data-aos="fade-in">
+            <i class="fas fa-quote-left text-4xl text-gray-300 mb-4"></i>
+            <p class="text-xl md:text-2xl font-serif text-gray-600 italic max-w-3xl mx-auto">
+                « L'enjeu n'est plus de bâtir la montagne de demain, mais de réinventer l'héritage d'hier pour le rendre compatible avec les impératifs écologiques actuels. »
+            </p>
+        </section>
+
+
+        <!-- Infos de la visite -->
+        <section class="mb-16 flex flex-wrap justify-center gap-3 text-sm" data-aos="fade-up">
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-calendar-day text-brand mr-2"></i>Mercredi 23 septembre 2026</span>
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-comments text-brand mr-2"></i>Échange avec Philippe et Chloé</span>
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-person-hiking text-brand mr-2"></i>Balade sur le plateau</span>
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-lightbulb text-brand mr-2"></i>Atelier créatif en salle</span>
+        </section>
+
+        <!-- Sommaire -->
+        <nav id="sommaire" class="mb-24 scroll-mt-24" aria-label="Sommaire du carnet" data-aos="fade-up">
+            <h2 class="text-center text-xs uppercase tracking-widest font-sans font-bold text-gray-500 mb-6">Les cinq étapes du carnet</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <a href="#post-1" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-mountain text-brand text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 1</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-brand">Géologie & Histoire</div>
+                </a>
+                <a href="#post-2" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-temperature-arrow-up text-blue-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 2</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-blue-600">Défi climatique</div>
+                </a>
+                <a href="#post-3" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-route text-orange-500 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 3</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-orange-500">Stratégie quatre saisons</div>
+                </a>
+                <a href="#post-4" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-seedling text-green-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 4</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-green-600">Démarche RSE</div>
+                </a>
+                <a href="#post-5" class="group col-span-2 md:col-span-1 bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-car-side text-pink-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 5</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-pink-600">Notre projet : Pass VIP</div>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Post 1 -->
+        <article id="post-1" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div data-aos="fade-right">
+                    <div class="text-brand font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-mountain mr-2"></i>Étape 1 • Aménagement du territoire</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Les racines de Chamrousse : des Bahamas aux glaciers</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Au cœur du massif de Belledonne, la station de Chamrousse offre bien plus qu'un simple panorama alpin ; elle est le témoin d'une histoire géologique fascinante et d'une audacieuse aventure humaine. Il y a des millions d'années, cet espace n'était autre qu'une mer chaude, semblable aux Bahamas actuelles, avant que les forces tectoniques ne soulèvent ce massif cristallin composé de magma, de feldspath et de quartz. Contrairement au Vercors voisin, de nature calcaire, Belledonne s'est dressé sous l'effet de forces colossales, suivi par l'ère des glaciations qui a creusé les vallées profondes que nous observons aujourd'hui.
+                        </p>
+                        <p class="mt-4">
+                            Sur le plan de l'aménagement du territoire, Chamrousse se distingue par son statut de « station de deuxième génération ». Contrairement aux villages de montagne traditionnels (première génération) qui se sont adaptés au tourisme, Chamrousse a été créée de toutes pièces dans le cadre des plans neige pour endiguer l'exode rural. Pensée comme un véritable « stade de neige » pour les citadins de la cuvette grenobloise toute proche, elle illustre parfaitement une économie spatiale centralisée. 
+                        </p>
+                        <p class="mt-4">
+                            Ce modèle, autrefois perçu comme le summum de la modernité et de l'ingénierie touristique, se heurte aujourd'hui aux limites de son écosystème. Philippe, guide de haute montagne qui travaille à la station en famille, nous l'a expliqué sans détour : contrairement aux deux autres stations du massif, Chamrousse ne reçoit pas de subventions et doit s'autogérer. Ce qu'elle gagne finance ses salaires, son énergie et ses investissements. Ce fonctionnement en régie l'oblige à une rigueur financière absolue, mais lui donne aussi de l'agilité : comme le domaine dépend d'une seule commune, les décisions se prennent vite avec la mairie. « Il faut savoir travailler ensemble », insiste-t-il. En observant ces infrastructures vieillissantes mais vaillantes, on prend conscience de la fragilité de ce modèle d'aménagement hors-sol. L'enjeu n'est plus de bâtir la montagne de demain, mais de réinventer l'héritage d'hier pour le rendre compatible avec les impératifs écologiques actuels.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-indigo-50 border-l-4 border-brand rounded-r-xl p-5">
+                        <div class="text-brand font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Pour beaucoup de Grenoblois, Chamrousse est l'un des premiers sommets que l'on observe pour savoir s'il a neigé. Timoté y voit un véritable atout économique : la station joue de cette image de « baromètre de la neige » et tire parti de sa proximité avec la ville, alors même que cette position de moyenne montagne l'expose davantage au réchauffement. Une force et une fragilité qui naissent du même héritage.</p>
+                    </aside>
+                </div>
+                <figure class="post-figure md:sticky md:top-28" data-aos="fade-left">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-brand transform translate-x-4 translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/IMG_0977.webp" data-lightbox data-caption="Le plateau et, au loin, les sommets du massif de Belledonne." class="block relative z-10"><img src="assets/images/IMG_0977.webp" width="1500" height="2000" alt="Le plateau et les sommets du massif de Belledonne" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                        <div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded text-xs font-semibold z-20 shadow">Massif Cristallin</div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Le plateau et, au loin, les sommets du massif de Belledonne.</span></figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article id="post-2" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <figure class="post-figure order-2 md:order-1 md:sticky md:top-28" data-aos="fade-right">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-blue-500 transform -translate-x-4 translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/IMG_0984.webp" data-lightbox data-caption="Sur le plateau, entre équipements de la station et forêt de résineux." class="block relative z-10"><img src="assets/images/IMG_0984.webp" width="1500" height="2000" alt="Infrastructures et environnement" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Sur le plateau, entre équipements de la station et forêt de résineux.</span></figcaption>
+                </figure>
+                <div class="order-1 md:order-2" data-aos="fade-left">
+                    <div class="text-blue-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-temperature-arrow-up mr-2"></i>Étape 2 • Économie de l'environnement</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Le défi climatique : la course à l'or blanc</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Face au réchauffement climatique indéniable, comme en témoignent les relevés de températures en hausse, Chamrousse se trouve à un carrefour critique. L'économie de l'environnement prend ici tout son sens : comment internaliser les externalités négatives tout en maintenant une activité viable ? La réponse actuelle passe par une optimisation technologique de l'or blanc. Le Pôle Neige de la station a révolutionné ses méthodes. Fini l'époque de la production déraisonnée ; aujourd'hui, la neige de culture est un circuit fermé ultra-optimisé. Les canons à neige modernes assurent que 90 % de l'eau projetée se transforme en neige, contre seulement 40 % par le passé. Très gourmande en énergie, elle n'est plus produite qu'au strict nécessaire. Même logique pour les remontées mécaniques : quand la fréquentation est faible, la station en fait tourner moins, ce qui économise environ 25 % d'énergie.
+                        </p>
+                        <p class="mt-4">
+                            Cependant, cette course à l'adaptation a un coût environnemental et financier majeur. Le damage des pistes, par exemple, représente un budget colossal d'environ 300 000 euros de carburant. Pour réduire son empreinte carbone, la station expérimente le HVO (huile végétale hydrotraitée), un biocarburant issu d'huiles de friture. Si cette initiative réduit drastiquement les émissions, elle confronte la régie à un arbitrage économique complexe, le HVO étant nettement plus onéreux que le gasoil classique. 
+                        </p>
+                        <p class="mt-4">
+                            De plus, avec une facture énergétique qui devrait bondir de 280 000 euros en 2023 à près d'un million d'euros en 2026, l'inflation énergétique menace directement la rentabilité. Ce contexte illustre parfaitement les concepts d'économie de l'environnement : la station paie le prix fort pour tenter de limiter son impact tout en sécurisant son activité. Chaque décision est désormais pesée au gramme de CO2 et au centime d'euro, témoignant d'une mutation forcée vers un modèle plus sobre.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-blue-50 border-l-4 border-blue-500 rounded-r-xl p-5">
+                        <div class="text-blue-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Le choix du HVO nous a surpris. Ce carburant, issu d'huiles de friture provenant d'industries des environs, pollue moins mais coûte nettement plus cher que le gasoil. Pour Timoté, il montre que Chamrousse « ne se contente pas de paroles » : la station accepte un surcoût réel pour mettre ses engagements en pratique. C'est, à nos yeux, la preuve la plus concrète de sa transition. Bertille a été frappée par l'état d'esprit de l'équipe, soudée comme une famille ou une bande d'amis : « ce n'est pas du discours, ça se voit dans leurs choix du quotidien ».</p>
+                    </aside>
+                </div>
+            </div>
+        </article>
+
+        <!-- Chiffres clés + répartition du budget -->
+        <section class="mb-24 md:mb-32 bg-white p-6 md:p-10 rounded-2xl shadow-lg border border-gray-100" data-aos="zoom-in">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">Chamrousse en chiffres</h3>
+                <p class="text-gray-500">Les ordres de grandeur recueillis lors de la visite</p>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+                <div class="rounded-xl bg-brand-light p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-brand font-serif"><span data-count="17">17</span> M€</div>
+                    <div class="text-sm text-gray-600 mt-1">de chiffre d'affaires annuel</div>
+                </div>
+                <div class="rounded-xl bg-blue-50 p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-blue-700 font-serif"><span data-count="97">97</span> %</div>
+                    <div class="text-sm text-gray-600 mt-1">du CA réalisé en hiver</div>
+                </div>
+                <div class="rounded-xl bg-orange-50 p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-orange-600 font-serif">×3,6</div>
+                    <div class="text-sm text-gray-600 mt-1">facture d'énergie : 280 k€ (2023) → 1 M€ (2026)</div>
+                </div>
+                <div class="rounded-xl bg-green-50 p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-green-700 font-serif"><span data-count="13000">13 000</span></div>
+                    <div class="text-sm text-gray-600 mt-1">skieurs par jour en hiver, contre 31 clients au bike park l'été</div>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h4 class="text-xl font-bold text-gray-800 mb-3">Modèle de répartition financière</h4>
+                    <p class="text-gray-600 mb-4">Les coûts de fonctionnement se répartissent en trois parts égales : salaires, énergie et investissements. Il reste environ 10 % de résultat net, une marge étroite quand la facture énergétique s'envole.</p>
+                    <p class="text-sm text-gray-400"><i class="fas fa-hand-pointer mr-1"></i> Survolez ou touchez le graphique pour le détail.</p>
+                </div>
+                <div class="relative mx-auto w-full max-w-sm h-80">
+                    <canvas id="budget-chart" aria-label="Répartition du budget : salaires 30 %, énergie 30 %, investissements 30 %, résultat net 10 %" role="img"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Post 3 -->
+        <article id="post-3" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div data-aos="fade-right">
+                    <div class="text-orange-500 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-route mr-2"></i>Étape 3 • Stratégie de diversification</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Le pivot stratégique : vers les quatre saisons</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Avec 97 % de son chiffre d'affaires généré par la seule saison hivernale, le modèle économique de Chamrousse souffre d'une hyper-dépendance dangereuse. Pour survivre, la station a entamé un pivot stratégique majeur, illustrant de manière empirique la théorie de la stratégie de diversification. L'objectif est clair : passer du statut de « station de ski » dépendante des aléas climatiques à celui de « village de montagne 4 saisons ». Cette transition vise à diluer le risque financier sur l'ensemble de l'année et à capter de nouveaux segments.
+                        </p>
+                        <p class="mt-4">
+                            La diversification s'opère par des investissements massifs dans des infrastructures estivales attractives : passerelle himalayenne, tyroliennes géantes, luges sur rail, et développement intensif du VTT (électrique et de descente). Toutefois, l'écart de rentabilité reste vertigineux. Actuellement, un « bike park » estival n'attire en moyenne que 31 clients par jour, contre des pics à 13 000 skieurs journaliers en plein hiver. L'été ne représente pour l'instant que 3 % du chiffre d'affaires. La géographie joue pourtant en faveur de la station : le jour de notre visite, il faisait environ 11 degrés de moins qu'à Grenoble, un écart que Philippe présente comme un véritable atout pour attirer l'été les citadins en quête de fraîcheur.
+                        </p>
+                        <p class="mt-4">
+                            Le défi de cette diversification n'est donc pas seulement d'offrir de nouvelles activités, mais de transformer profondément les attentes des consommateurs. La station doit réinventer son offre de valeur, en proposant non plus du « ski », mais une véritable « expérience montagne » globale. Pousser la diversification demande des investissements lourds sans garantie de retour à court terme, un pari risqué mais absolument vital pour assurer la pérennité économique de Chamrousse face à l'inéluctable déclin de l'enneigement.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-orange-50 border-l-4 border-orange-400 rounded-r-xl p-5">
+                        <div class="text-orange-600 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">À midi, un petit groupe (Killian, Timoté et deux camarades) est parti marcher autour du plateau. La vue, le calme et le paysage bucolique nous ont fait comprendre pourquoi la station attire autant de familles : l'« expérience montagne » existe déjà, sans remontée mécanique. Nous avons en revanche été déçus d'apprendre que de grandes stations d'altitude comme Tignes ou Val Thorens, moins exposées, ne préparent pas encore leur propre transition. Comme Timoté, nous y voyons une erreur stratégique : ne pas anticiper un réchauffement presque certain à l'horizon de 10 à 15 ans, c'est laisser à des stations comme Chamrousse une avance précieuse.</p>
+                    </aside>
+                </div>
+                <figure class="post-figure md:sticky md:top-28" data-aos="fade-left">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-orange-400 transform translate-x-4 -translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/IMG_0999.webp" data-lightbox data-caption="Pistes de VTT, remontées et aires de pique-nique : la station se prépare à l'été." class="block relative z-10"><img src="assets/images/IMG_0999.webp" width="1500" height="2000" alt="Pistes de VTT et remontées mécaniques en été" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Pistes de VTT, remontées et aires de pique-nique : la station se prépare à l'été.</span></figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <!-- Post 4 -->
+        <article id="post-4" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <figure class="post-figure order-2 md:order-1 md:sticky md:top-28" data-aos="fade-right">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-green-500 transform -translate-x-4 -translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/IMG_0991.webp" data-lightbox data-caption="Un panneau de sensibilisation au cœur des espaces naturels protégés." class="block relative z-10"><img src="assets/images/IMG_0991.webp" width="1500" height="2000" alt="Tourbière et espaces protégés" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                        <div class="absolute top-4 left-4 bg-green-100 text-green-800 px-3 py-1 rounded text-xs font-bold z-20 shadow flex items-center">
+                            <i class="fas fa-leaf mr-2"></i> Label Flocon Vert
+                        </div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Un panneau de sensibilisation au cœur des espaces naturels protégés.</span></figcaption>
+                </figure>
+                <div class="order-1 md:order-2" data-aos="fade-left">
+                    <div class="text-green-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-seedling mr-2"></i>Étape 4 • Démarche RSE</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Coexister avec le vivant : protéger les biens communs</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Le passage vers un tourisme quatre saisons engendre de nouveaux défis écologiques, mettant la responsabilité sociétale des entreprises (RSE) au cœur des préoccupations de Chamrousse. Attirant une clientèle nouvelle, parfois peu familière avec les codes de la montagne, la station doit gérer l'impact de ces « excursionnistes » estivaux. La protection des biens communs environnementaux devient une urgence absolue. Le territoire abrite des trésors écologiques fragiles, comme sa tourbière millénaire. Ancien lac glaciaire peu à peu comblé, ce milieu unique, où poussent de rares plantes carnivores, est d'une vulnérabilité extrême au piétinement. Il est aujourd'hui classé : on n'y passe qu'en hiver, sous la neige, pour ne pas abîmer le sol.
+                        </p>
+                        <p class="mt-4">
+                            L'équation est délicate : d'après nos notes de visite, environ 80 % de la zone est classée protégée, alors même que la fréquentation estivale ne cesse d'augmenter. Pour concilier développement touristique et protection, la station est labellisée depuis longtemps « Flocon Vert », un label porté par l'association Mountain Riders, et l'un de nos intervenants en est le référent sur place. Cet engagement RSE se traduit par des actions de terrain concrètes : interdiction et contrôle des bivouacs sauvages, signalétique pédagogique ludique pour rééduquer le grand public, et gestion des mobilités douces avec la mise en place de navettes depuis la vallée pour réduire le trafic automobile.
+                        </p>
+                        <p class="mt-4">
+                            Le partenariat stratégique noué avec Grenoble École de Management (GEM) s'inscrit dans cette démarche : analyser l'attractivité de la montagne comme refuge de fraîcheur pour anticiper les futurs flux migratoires touristiques. La station ne peut plus se contenter d'exploiter la nature ; elle doit désormais la protéger activement. C'est l'essence même d'une démarche RSE aboutie : intégrer les contraintes environnementales non pas comme des freins, mais comme le fondement de la stratégie de développement futur.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-green-50 border-l-4 border-green-500 rounded-r-xl p-5">
+                        <div class="text-green-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Timoté, déjà familier de la montagne, a apprécié la volonté de la station de « rééduquer » le public aux codes de la montagne, perdus selon elle depuis le Covid-19. Nous partageons ce point de vue : protéger la tourbière ou faire respecter l'interdiction du bivouac passe d'abord par la pédagogie. C'est elle qui peut rendre la hausse de la fréquentation estivale compatible avec la préservation du site.</p>
+                    </aside>
+                </div>
+            </div>
+        </article>
+
+        <!-- Post 5 : atelier créatif -->
+        <article id="post-5" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div data-aos="fade-right">
+                    <div class="text-pink-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-car-side mr-2"></i>Étape 5 • Atelier créatif</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Pass VIP : monter à plusieurs pour polluer moins</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            L'après-midi, la visite s'est prolongée en salle par un atelier : chaque groupe devait imaginer une solution concrète pour la station. La consigne était double : limiter les dégâts environnementaux tout en rendant Chamrousse plus attractive. Notre sujet portait sur l'environnement, avec une question simple en apparence : comment réduire l'empreinte carbone du trajet vers la station pendant la saison d'hiver ? Elle faisait directement écho à ce que nous avions entendu le matin même : l'accès à Chamrousse est un point faible, avec un trafic routier peu fluide qui pousse la station à déployer des bus depuis la vallée du Grésivaudan.
+                        </p>
+                        <p class="mt-4">
+                            Notre réponse : le Pass VIP, pour « Véhicule Intelligemment Propre ». C'est une application de covoiturage dédiée à Chamrousse, pensée comme un BlaBlaCar auquel on ajouterait une fonction de « match » inspirée des applications de rencontre. Les skieurs qui montent le même jour sont mis en relation, partagent les frais du trajet et prennent conscience, au passage, des enjeux climatiques qui touchent directement la station. Pour rendre le covoiturage attractif, notre affiche détaille des avantages concrets : des réductions progressives de 10 à 20 %, un parking VIP réservé aux voitures pleines et un système de points qui récompense les trajets partagés.
+                        </p>
+                        <p class="mt-4">
+                            Sur le plan théorique, le projet s'attaque à une externalité négative, les émissions liées au transport, non par la contrainte mais par l'incitation : rendre le comportement vertueux plus économique et plus agréable que de monter seul en voiture.
+                        </p>
+                        <p class="mt-4">
+                            L'exercice nous a aussi appris à défendre une idée en très peu de temps. Timoté l'a trouvé particulièrement stimulant, car ces propositions ne relèvent pas du simple jeu : elles peuvent réellement ouvrir de nouvelles pistes à une station qui cherche justement à fluidifier sa route d'accès.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-pink-50 border-l-4 border-pink-500 rounded-r-xl p-5">
+                        <div class="text-pink-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Une très bonne dynamique de groupe et une répartition claire des tâches nous ont permis de produire une affiche soignée et un pitch clair, récompensés par une descente en luge à Chamrousse. Les projets des autres groupes, innovants et présentés avec beaucoup d'humour, nous ont convaincus que des étudiants peuvent réellement nourrir la réflexion d'une station sur son avenir.</p>
+                    </aside>
+                </div>
+                <figure class="post-figure md:sticky md:top-28" data-aos="fade-left">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-pink-400 transform translate-x-4 translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/IMG_1024.webp" data-lightbox data-caption="Notre affiche du Pass VIP, présentée lors de l'atelier." class="block relative z-10">
+                            <img src="assets/images/IMG_1024.webp" width="1500" height="2000" alt="Notre affiche du Pass VIP : réductions, parking VIP et système de points" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy">
+                        </a>
+                        <div class="absolute top-4 left-4 bg-pink-100 text-pink-800 px-3 py-1 rounded text-xs font-bold z-20 shadow flex items-center">
+                            <i class="fas fa-trophy mr-2"></i> Projet récompensé
+                        </div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Notre affiche du Pass VIP, présentée lors de l'atelier.</span></figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <!-- Avant / après -->
+        <section class="mb-24 md:mb-32" aria-labelledby="avant-apres-titre">
+            <div class="text-center mb-8" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-xs tracking-widest mb-2"><i class="fas fa-arrows-rotate mr-2" aria-hidden="true"></i>Notre regard a changé</div>
+                <h3 id="avant-apres-titre" class="text-2xl md:text-3xl font-bold text-gray-800">Avant / après la visite</h3>
+            </div>
+            <div class="avant-apres" data-reveal-pair>
+                <div class="aa-card aa-avant">
+                    <div class="aa-label"><i class="fas fa-cloud mr-2" aria-hidden="true"></i>Avant, nous pensions</div>
+                    <p>« Une station de ski, c'est d'abord de la neige et des remontées mécaniques. »</p>
+                </div>
+                <div class="aa-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></div>
+                <div class="aa-card aa-apres">
+                    <div class="aa-label"><i class="fas fa-lightbulb mr-2" aria-hidden="true"></i>Après, nous savons</div>
+                    <p>C'est une entreprise sans subvention qui finance seule sa transition : une facture d'énergie presque multipliée par 3,6, un carburant plus cher pour polluer moins, et un pari sur les quatre saisons.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galerie -->
+        <section id="galerie" class="mb-24 scroll-mt-24">
+            <div class="text-center mb-10" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-sm tracking-wide mb-2"><i class="fas fa-camera mr-2"></i>Carnet photo</div>
+                <h2 class="text-3xl md:text-4xl text-gray-800 mb-3">Chamrousse en images</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">De la découverte du plateau à l'atelier en salle. Cliquez sur une photo pour l'agrandir.</p>
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-800 mb-4"><i class="fas fa-person-hiking text-brand mr-2"></i>Sur le terrain</h3>
+            <div class="columns-2 md:columns-3 gap-4 mb-12">
+                <a href="assets/images/IMG_0976.webp" data-lightbox data-caption="En route vers la station" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_0976.webp" width="480" height="640" alt="En route vers la station" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_0978.webp" data-lightbox data-caption="Le panorama sur Belledonne" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_0978.webp" width="480" height="640" alt="Le panorama sur Belledonne" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_0979.webp" data-lightbox data-caption="Premières explications sur le terrain" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_0979.webp" width="480" height="640" alt="Premières explications sur le terrain" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_0983.webp" data-lightbox data-caption="Découverte du plateau" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_0983.webp" width="480" height="640" alt="Découverte du plateau" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_0990.webp" data-lightbox data-caption="Balade le long du ruisseau" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_0990.webp" width="480" height="640" alt="Balade le long du ruisseau" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_0993.webp" data-lightbox data-caption="Pause sur le sentier" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_0993.webp" width="480" height="640" alt="Pause sur le sentier" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_0997.webp" data-lightbox data-caption="Les sommets de Belledonne" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_0997.webp" width="480" height="640" alt="Les sommets de Belledonne" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_0998.webp" data-lightbox data-caption="Arrivée au pied des remontées" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_0998.webp" width="480" height="640" alt="Arrivée au pied des remontées" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1001.webp" data-lightbox data-caption="Les remontées mécaniques hors saison" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1001.webp" width="480" height="640" alt="Les remontées mécaniques hors saison" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1002.webp" data-lightbox data-caption="Les pistes, version estivale" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1002.webp" width="640" height="480" alt="Les pistes, version estivale" class="w-full" loading="lazy">
+                </a>
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-800 mb-2"><i class="fas fa-lightbulb text-orange-500 mr-2"></i>L'atelier créatif</h3>
+            <p class="text-gray-500 mb-4">En salle, chaque groupe imagine et présente une solution concrète pour la station. Le nôtre : le Pass VIP.</p>
+            <div class="columns-2 md:columns-3 gap-4">
+                <a href="assets/images/IMG_1003.webp" data-lightbox data-caption="Atelier en salle : réflexion par groupes" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1003.webp" width="480" height="640" alt="Atelier en salle : réflexion par groupes" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1008.webp" data-lightbox data-caption="Premières idées sur le papier" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1008.webp" width="480" height="640" alt="Premières idées sur le papier" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1009.webp" data-lightbox data-caption="Le plan de l'affiche « VIP »" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1009.webp" width="480" height="640" alt="Le plan de l'affiche « VIP »" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1010.webp" data-lightbox data-caption="Le logo prend forme" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1010.webp" width="480" height="640" alt="Le logo prend forme" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1011.webp" data-lightbox data-caption="L'affiche en construction" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1011.webp" width="640" height="480" alt="L'affiche en construction" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1013.webp" data-lightbox data-caption="Dernières retouches" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1013.webp" width="480" height="640" alt="Dernières retouches" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1014.webp" data-lightbox data-caption="Présentation des projets" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1014.webp" width="480" height="640" alt="Présentation des projets" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1016.webp" data-lightbox data-caption="Présentation de l'affiche « VIP »" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1016.webp" width="480" height="640" alt="Présentation de l'affiche « VIP »" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1022.webp" data-lightbox data-caption="Le groupe et son affiche" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1022.webp" width="640" height="480" alt="Le groupe et son affiche" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/IMG_1024.webp" data-lightbox data-caption="L'affiche finale" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/thumbs/IMG_1024.webp" width="480" height="640" alt="L'affiche finale" class="w-full" loading="lazy">
+                </a>
+            </div>
+        </section>
+
+        <!-- Sources -->
+        <section class="mb-16 bg-gray-50 border border-gray-200 rounded-2xl p-6 text-sm text-gray-600" data-aos="fade-up">
+            <h3 class="text-lg font-bold text-gray-800 mb-3"><i class="fas fa-link mr-2 text-gray-400"></i>Sources</h3>
+            <p class="mb-3">Ce carnet s'appuie sur l'enregistrement de la présentation du 23 septembre 2026 et sur nos notes de terrain, complétés par :</p>
+            <ul class="space-y-1 list-disc pl-5">
+                <li><a class="text-brand hover:underline" href="https://www.flocon-vert.org/" target="_blank" rel="noopener">Flocon Vert, le label des destinations de montagne engagées (association Mountain Riders)</a></li>
+                <li><a class="text-brand hover:underline" href="https://www.chamrousse.com/" target="_blank" rel="noopener">Chamrousse : site officiel de la station</a></li>
+            </ul>
+        </section>
+
+        <!-- Suite du voyage -->
+        <section aria-label="Suite du voyage" data-aos="fade-up">
+            <a href="jeu.html?station=chamrousse" class="flex items-center justify-center bg-brand text-white font-semibold px-6 py-4 rounded-xl hover:bg-brand-dark transition shadow mb-6">
+                <i class="fas fa-gamepad mr-3" aria-hidden="true"></i> Tester mes connaissances sur Chamrousse
+            </a>
+            <div id="carnet-nav" data-carnet="chamrousse"></div>
+        </section>
+
+    </main>
+
+    <div id="site-footer" data-tags="Économie de l'environnement|Stratégie de diversification|Démarche RSE|Externalités et mobilité"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+    <script src="js/site.js?v=20261204j"></script>
+    <script src="js/wow.js?v=20261204j"></script>
+    <script>
+        // Graphique de répartition du budget
+        if (window.Chart) {
+            new Chart(document.getElementById('budget-chart'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['Salaires & personnel', 'Énergie & fonctionnement', 'Investissements (diversification)', 'Résultat net'],
+                    datasets: [{
+                        data: [30, 30, 30, 10],
+                        backgroundColor: ['#3730a3', '#f97316', '#16a34a', '#93c5fd'],
+                        borderColor: '#ffffff',
+                        borderWidth: 3,
+                        hoverOffset: 12
+                    }]
+                },
+                options: {
+                    maintainAspectRatio: false,
+                    cutout: '58%',
+                    plugins: {
+                        legend: { position: 'bottom', labels: { boxWidth: 14, padding: 14, font: { family: "'Source Sans Pro', sans-serif", size: 13 } } },
+                        tooltip: { callbacks: { label: c => ` ${c.label} : ${c.parsed} %` } }
+                    }
+                }
+            });
+        }
+
+        // Compteurs animés des chiffres clés
+        const counters = document.querySelectorAll('[data-count]');
+        const animate = el => {
+            const target = Number(el.dataset.count);
+            const start = performance.now();
+            const step = now => {
+                const p = Math.min((now - start) / 1200, 1);
+                el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('fr-FR');
+                if (p < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+        };
+        if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const io = new IntersectionObserver(entries => entries.forEach(e => {
+                if (e.isIntersecting) { animate(e.target); io.unobserve(e.target); }
+            }), { threshold: 0.6 });
+            counters.forEach(c => io.observe(c));
+        }
+    </script>
+    <script src="js/scene3d.js?v=20261204j"></script>
+    <script src="js/schema-chamrousse.js?v=20261204j"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'équipe - Carnet de Voyage</title>
+    <meta name="description" content="L'équipe derrière le Carnet de Voyage : Timoté Leroy, Laura-Line Maillet, Bertille Regnier, Aubin Talvat et Killian Le Dimna, Grenoble École de Management.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+    <script>try { if (localStorage.getItem('carnet-theme') === 'nuit') document.documentElement.classList.add('nuit'); } catch (e) {}</script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="css/style.css?v=20261204j">
+    <link rel="stylesheet" href="css/tailwind.css?v=20261204j">
+</head>
+<body class="antialiased flex flex-col min-h-screen" data-page="equipe">
+
+    <div id="site-header"></div>
+
+    <!-- En-tête -->
+    <header class="bg-brand-light">
+        <div class="max-w-5xl mx-auto px-4 py-16 md:py-20 text-center" data-aos="fade-up">
+            <div class="text-brand font-bold uppercase text-sm tracking-widest mb-3"><i class="fas fa-users mr-2" aria-hidden="true"></i>Qui sommes-nous ?</div>
+            <h1 class="text-4xl md:text-6xl font-bold text-brand-dark mb-6">L'équipe</h1>
+            <p class="text-lg text-gray-700 max-w-2xl mx-auto">Nous sommes cinq, à Grenoble École de Management, réunis pour les sorties « Hors les Murs ». À chaque étape, nous observons, questionnons les acteurs du terrain et partageons ici notre regard.</p>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-16 w-full flex-grow">
+
+        <!-- Photo de groupe : déposer le fichier dans assets/images/equipe/groupe.jpg -->
+        <section class="mb-20" data-aos="fade-up">
+            <figure class="relative rounded-3xl overflow-hidden shadow-xl bg-gray-100 aspect-[4/3] sm:aspect-[16/9] md:aspect-[21/9]">
+                <img loading="lazy" decoding="async" src="assets/images/equipe/groupe.jpg" alt="Photo de groupe de l'équipe" class="w-full h-full object-cover" data-photo>
+                <!-- En attendant la photo de groupe : une mosaïque de nos sorties -->
+                <div class="photo-placeholder hidden absolute inset-0">
+                    <div class="grid grid-cols-4 h-full" aria-hidden="true">
+                        <img loading="lazy" decoding="async" src="assets/images/thumbs/IMG_0978.webp" alt="" class="w-full h-full object-cover">
+                        <img loading="lazy" decoding="async" src="assets/images/fds/thumbs/table-ronde-1.webp" alt="" class="w-full h-full object-cover">
+                        <img loading="lazy" decoding="async" src="assets/images/thumbs/IMG_0997.webp" alt="" class="w-full h-full object-cover">
+                        <img loading="lazy" decoding="async" src="assets/images/fds/thumbs/cobot-1.webp" alt="" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-brand-dark/30 to-transparent flex items-end justify-center p-6">
+                        <p class="text-white font-serif text-xl md:text-2xl italic text-center">Sur le terrain, de Chamrousse à MasterGrid</p>
+                    </div>
+                </div>
+            </figure>
+        </section>
+
+        <!-- Membres -->
+        <section>
+            <h2 class="text-3xl md:text-4xl text-gray-800 text-center mb-12" data-aos="fade-up">Les membres</h2>
+            <div id="team-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6">
+                <!-- Cartes générées à partir de TEAM -->
+            </div>
+        </section>
+
+        <!-- Notre démarche -->
+        <section class="mt-24 grid md:grid-cols-3 gap-6" data-aos="fade-up">
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                <i class="fas fa-binoculars text-brand text-2xl mb-3"></i>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Observer</h3>
+                <p class="text-gray-600">Aller sur le terrain, écouter les acteurs et noter ce qui nous étonne.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                <i class="fas fa-lightbulb text-orange-500 text-2xl mb-3"></i>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Analyser</h3>
+                <p class="text-gray-600">Relier nos observations aux concepts vus en cours et prendre du recul.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                <i class="fas fa-pen-nib text-green-600 text-2xl mb-3"></i>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Partager</h3>
+                <p class="text-gray-600">Raconter chaque sortie dans ce carnet, en textes, en images et en quizz.</p>
+            </div>
+        </section>
+
+        <div class="mt-16 text-center" data-aos="fade-up">
+            <a href="index.html#destinations" class="inline-block bg-brand text-white font-bold px-8 py-4 rounded-full shadow-lg hover:bg-brand-dark transition">
+                <i class="fas fa-book-open mr-2"></i> Lire nos carnets
+            </a>
+        </div>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/site.js?v=20261204j"></script>
+    <script src="js/wow.js?v=20261204j"></script>
+    <script>
+        // Cartes des membres (données dans js/site.js : TEAM)
+        const grid = document.getElementById('team-grid');
+        grid.innerHTML = TEAM.map((m, i) => `
+            <article data-tilt class="bg-white rounded-2xl shadow-sm border border-gray-100 p-5 sm:p-6 text-center hover:shadow-md transition ${i === TEAM.length - 1 && TEAM.length % 2 ? 'col-span-2 md:col-span-1' : ''}" data-aos="fade-up" data-aos-delay="${i * 100}">
+                <div class="flex justify-center mb-4">${avatarHTML(m, 'w-28 h-28 sm:w-32 sm:h-32', 'text-4xl')}</div>
+                <h3 class="text-lg sm:text-xl font-bold text-gray-800">${m.name}</h3>
+                ${m.role ? `<p class="text-brand text-sm font-semibold mt-1">${m.role}</p>` : ''}
+                <p class="text-gray-500 text-sm mt-1">Grenoble EM</p>
+            </article>`).join('');
+        watchPhotos(grid);
+    </script>
+</body>
+</html>

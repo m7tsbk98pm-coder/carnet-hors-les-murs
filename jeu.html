@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth bg-gray-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Grand Jeu : le réseau des transitions - Carnet de Voyage</title>
+    <meta name="description" content="Guidez la télécabine sur une maquette 3D de la région grenobloise et rallumez nos quatre étapes « Hors les Murs » en relevant leurs défis et en répondant aux questions de nos carnets.">
+    <meta property="og:image" content="assets/images/IMG_0978.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+    <script>try { if (localStorage.getItem('carnet-theme') === 'nuit') document.documentElement.classList.add('nuit'); } catch (e) {}</script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="css/style.css?v=20261204j">
+    <link rel="stylesheet" href="css/tailwind.css?v=20261204j">
+</head>
+<body class="antialiased flex flex-col min-h-screen" data-page="jeu">
+
+    <div id="site-header"></div>
+
+    <main class="jeu-main flex-grow">
+        <section class="jeu" id="jeu" aria-label="Le Grand Jeu : le réseau des transitions">
+
+            <!-- Maquette 3D : le canevas et les étiquettes des stations sont ajoutés par js/jeu.js -->
+            <div class="jeu-stage" data-stage></div>
+
+            <!-- Tableau de bord -->
+            <div class="jeu-hud" data-hud hidden>
+                <div class="jeu-hud-card">
+                    <div class="jeu-hud-row">
+                        <span class="jeu-hud-label"><i class="fas fa-bolt" aria-hidden="true"></i> Énergie</span>
+                        <span class="jeu-energy" role="meter" aria-label="Énergie" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" data-energy-meter><span data-energy-bar></span></span>
+                        <span class="jeu-hud-value" data-energy-text>100</span>
+                    </div>
+                    <div class="jeu-hud-row">
+                        <span class="jeu-hud-label"><i class="fas fa-star" aria-hidden="true"></i> Score</span>
+                        <span class="jeu-hud-value" data-score>0</span>
+                        <span class="jeu-hud-sep" aria-hidden="true">·</span>
+                        <span class="jeu-hud-label"><i class="fas fa-lightbulb" aria-hidden="true"></i> Stations</span>
+                        <span class="jeu-hud-value" data-lit>0 / 4</span>
+                    </div>
+                </div>
+                <div class="jeu-hud-actions">
+                    <button type="button" class="jeu-chip" data-sound aria-pressed="false"><i class="fas fa-volume-xmark" aria-hidden="true"></i><span>Son coupé</span></button>
+                    <button type="button" class="jeu-chip" data-recenter><i class="fas fa-rotate-left" aria-hidden="true"></i><span>Recentrer</span></button>
+                    <a class="jeu-chip" href="quizz.html"><i class="fas fa-list-check" aria-hidden="true"></i><span>Version texte</span></a>
+                </div>
+            </div>
+
+            <p class="jeu-hint" data-hint aria-live="polite" hidden></p>
+            <p class="sr-only" data-sr aria-live="polite"></p>
+
+            <!-- Panneau des questions -->
+            <aside class="jeu-panel" data-panel hidden aria-labelledby="jeu-panel-title">
+                <div class="jeu-panel-head" data-panel-head>
+                    <span class="jeu-panel-icon" data-panel-icon aria-hidden="true"></span>
+                    <div class="min-w-0">
+                        <p class="jeu-panel-kicker" data-panel-kicker></p>
+                        <h2 class="jeu-panel-title" id="jeu-panel-title" data-panel-title></h2>
+                    </div>
+                </div>
+                <ol class="jeu-dots" data-dots aria-hidden="true"></ol>
+                <div class="jeu-panel-body" data-panel-body></div>
+            </aside>
+
+            <!-- Écran d'accueil -->
+            <div class="jeu-overlay" data-start>
+                <div class="jeu-card">
+                    <p class="jeu-kicker"><i class="fas fa-gamepad mr-2" aria-hidden="true"></i>Le Grand Jeu</p>
+                    <h1 class="jeu-title">Le réseau des transitions</h1>
+                    <p class="jeu-lead">Guidez la télécabine sur la maquette de la région grenobloise. Chaque étape de notre parcours est éteinte : relevez son défi et répondez à ses questions pour la rallumer.</p>
+                    <ul class="jeu-rules">
+                        <li><i class="fas fa-hand-pointer" aria-hidden="true"></i>Touchez une station pour y aller (au clavier : Tab puis Entrée), faites glisser pour tourner la vue.</li>
+                        <li><i class="fas fa-puzzle-piece" aria-hidden="true"></i>À chaque station, un défi en lien avec la sortie, puis quelques questions.</li>
+                        <li><i class="fas fa-lightbulb" aria-hidden="true"></i>Une station s'allume avec au moins la moitié des points.</li>
+                        <li><i class="fas fa-bolt" aria-hidden="true"></i>Chaque erreur coûte de l'énergie à la télécabine.</li>
+                        <li><i class="fas fa-award" aria-hidden="true"></i>Chaque station allumée rapporte un badge, en or si elle est réussie sans faute.</li>
+                        <li><i class="fas fa-mountain-sun" aria-hidden="true"></i>Le sommet du bilan s'ouvre une fois les trois sorties visitées.</li>
+                    </ul>
+                    <!-- Rempli d'avance (même contenu que js/jeu.js) pour que l'écran ne saute pas au chargement -->
+                    <div class="jeu-modes" role="radiogroup" aria-label="Choisir un parcours" data-modes><button type="button" role="radio" aria-checked="true" data-mode="all" class="jeu-mode">Le parcours complet <span>(37 pts)</span></button><button type="button" role="radio" aria-checked="false" data-mode="chamrousse" class="jeu-mode">Chamrousse <span>(9 pts)</span></button><button type="button" role="radio" aria-checked="false" data-mode="fds" class="jeu-mode">Fête de la Science <span>(7 pts)</span></button><button type="button" role="radio" aria-checked="false" data-mode="mastergrid" class="jeu-mode">MasterGrid <span>(7 pts)</span></button><button type="button" role="radio" aria-checked="false" data-mode="conclusion" class="jeu-mode">Le sommet du bilan <span>(14 pts)</span></button></div>
+                    <p class="jeu-best" data-best hidden><i class="fas fa-medal" aria-hidden="true"></i><span></span></p>
+                    <div class="jeu-badges is-mini" data-start-badges hidden>
+                        <p class="jeu-badges-title"><i class="fas fa-award" aria-hidden="true"></i>Vos badges <span data-badges-count></span></p>
+                        <ul></ul>
+                    </div>
+                    <button type="button" class="jeu-btn jeu-btn-primary" data-play>Jouer <i class="fas fa-play ml-2" aria-hidden="true"></i></button>
+                    <p class="jeu-alt"><a href="quizz.html">Préférer la version texte du quizz</a></p>
+                </div>
+            </div>
+
+            <!-- Écran de fin -->
+            <div class="jeu-overlay" data-end hidden>
+                <div class="jeu-card" role="dialog" aria-labelledby="jeu-end-title">
+                    <div class="jeu-end-icon" data-end-icon aria-hidden="true">🏆</div>
+                    <h2 class="jeu-title" id="jeu-end-title" data-end-title>Réseau rallumé !</h2>
+                    <p class="jeu-lead" data-end-text></p>
+                    <div class="jeu-end-stats">
+                        <div><strong data-end-score>0</strong><span>points</span></div>
+                        <div><strong data-end-lit>0</strong><span>stations allumées</span></div>
+                        <div><strong data-end-energy>0</strong><span>énergie restante</span></div>
+                    </div>
+                    <ul class="jeu-end-list" data-end-list></ul>
+                    <div class="jeu-badges" data-end-badges hidden>
+                        <p class="jeu-badges-title"><i class="fas fa-award" aria-hidden="true"></i>Vos badges <span data-badges-count></span></p>
+                        <ul></ul>
+                    </div>
+                    <div class="jeu-records" data-records hidden>
+                        <p class="jeu-records-title"><i class="fas fa-ranking-star" aria-hidden="true"></i>Vos meilleurs parcours sur cet appareil</p>
+                        <ol></ol>
+                    </div>
+                    <div class="jeu-end-actions">
+                        <button type="button" class="jeu-btn jeu-btn-primary" data-replay><i class="fas fa-redo mr-2" aria-hidden="true"></i>Rejouer</button>
+                        <button type="button" class="jeu-btn jeu-btn-ghost" data-share><i class="fas fa-share-nodes mr-2" aria-hidden="true"></i>Partager mon score</button>
+                        <a class="jeu-btn jeu-btn-ghost" href="index.html#destinations"><i class="fas fa-book-open mr-2" aria-hidden="true"></i>Relire les carnets</a>
+                    </div>
+                    <p class="jeu-share-status" data-share-status aria-live="polite"></p>
+                </div>
+            </div>
+
+            <noscript><div class="jeu-overlay"><div class="jeu-card"><p>Le jeu a besoin de JavaScript. <a href="quizz.html">Ouvrir la version texte du quizz</a>.</p></div></div></noscript>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/site.js?v=20261204j" defer></script>
+    <script src="js/wow.js?v=20261204j" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js" defer></script>
+    <script src="js/questions.js?v=20261204j" defer></script>
+    <script src="js/jeu-defis.js?v=20261204j" defer></script>
+    <script src="js/jeu.js?v=20261204j" defer></script>
+</body>
+</html>

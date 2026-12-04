@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth bg-gray-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le quizz (version texte) - Carnet de Voyage</title>
+    <meta name="description" content="Testez vos connaissances sur nos sorties « Hors les Murs » avec le Grand Quizz du Carnet de Voyage.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+    <script>try { if (localStorage.getItem('carnet-theme') === 'nuit') document.documentElement.classList.add('nuit'); } catch (e) {}</script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="css/style.css?v=20261204j">
+    <link rel="stylesheet" href="css/tailwind.css?v=20261204j">
+</head>
+<body class="antialiased flex flex-col min-h-screen" data-page="quizz">
+
+    <div id="site-header"></div>
+
+    <!-- Quiz Container -->
+    <main class="flex-grow flex items-center justify-center py-12 px-4">
+        <div class="max-w-2xl w-full bg-white rounded-3xl shadow-xl overflow-hidden" data-aos="fade-up">
+
+            <!-- Header -->
+            <div class="bg-brand p-8 text-center text-white relative">
+                <h1 class="text-3xl font-bold font-serif mb-2">Testez vos connaissances</h1>
+                <p class="text-brand-light opacity-90">Questions tirées de nos carnets de voyage</p>
+                <a href="jeu.html" class="inline-flex items-center mt-4 text-sm font-semibold bg-white/15 hover:bg-white/25 px-4 py-2 rounded-full transition"><i class="fas fa-cube mr-2" aria-hidden="true"></i>Jouer à la version 3D</a>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="bg-gray-200 h-2 w-full">
+                <div id="progress-bar" class="bg-orange-400 h-2 transition-all duration-500 ease-out" style="width: 0%"></div>
+            </div>
+
+            <!-- Quiz Content -->
+            <div class="p-6 sm:p-8 md:p-12">
+
+                <!-- Start Screen -->
+                <div id="start-screen" class="text-center">
+                    <i class="fas fa-brain text-6xl text-brand mb-6"></i>
+                    <h2 class="text-2xl font-bold mb-4">Prêt à relever le défi ?</h2>
+                    <p class="text-gray-600 mb-6">Ce quizz est évolutif : de nouvelles questions arrivent après chaque sortie.<span id="picker-hint"> Choisissez un carnet ou testez-vous sur tout.</span></p>
+
+                    <div id="sortie-picker" class="flex flex-wrap justify-center gap-2 mb-8" role="radiogroup" aria-label="Choisir un carnet">
+                        <!-- Boutons générés à partir de SORTIES (pré-remplis pour que la page ne saute pas au chargement) -->
+                        <button type="button" role="radio" aria-checked="true" data-sortie="all" class="px-4 py-2 rounded-full text-sm font-semibold border transition bg-brand text-white border-brand">Tous les carnets <span class="opacity-70">(27)</span></button><button type="button" role="radio" aria-checked="false" data-sortie="chamrousse" class="px-4 py-2 rounded-full text-sm font-semibold border transition bg-white text-gray-600 border-gray-200 hover:border-brand hover:text-brand">Chamrousse <span class="opacity-70">(7)</span></button><button type="button" role="radio" aria-checked="false" data-sortie="fds" class="px-4 py-2 rounded-full text-sm font-semibold border transition bg-white text-gray-600 border-gray-200 hover:border-brand hover:text-brand">Fête de la Science <span class="opacity-70">(8)</span></button><button type="button" role="radio" aria-checked="false" data-sortie="mastergrid" class="px-4 py-2 rounded-full text-sm font-semibold border transition bg-white text-gray-600 border-gray-200 hover:border-brand hover:text-brand">MasterGrid <span class="opacity-70">(8)</span></button><button type="button" role="radio" aria-checked="false" data-sortie="conclusion" class="px-4 py-2 rounded-full text-sm font-semibold border transition bg-white text-gray-600 border-gray-200 hover:border-brand hover:text-brand">Le bilan <span class="opacity-70">(4)</span></button>
+                    </div>
+
+                    <p id="best-score" class="hidden text-sm text-gray-500 mb-6"><i class="fas fa-medal text-amber-500 mr-1" aria-hidden="true"></i><span></span></p>
+
+                    <button id="start-btn" class="bg-brand text-white font-bold text-lg px-8 py-3 rounded-full hover:bg-brand-dark transition shadow-lg w-full md:w-auto">
+                        Commencer <i class="fas fa-play ml-2"></i>
+                    </button>
+                </div>
+
+                <!-- Question Screen -->
+                <div id="question-screen" class="hidden">
+                    <div class="flex justify-between items-center gap-3 mb-6">
+                        <span id="question-counter" class="text-sm font-bold text-brand uppercase tracking-wider">Question 1 / 5</span>
+                        <span id="category-badge" class="bg-gray-100 text-gray-600 px-3 py-1 rounded text-xs font-semibold text-right">Catégorie</span>
+                    </div>
+
+                    <figure id="question-photo" class="hidden mb-6 rounded-xl overflow-hidden bg-gray-100 shadow-inner">
+                        <img loading="lazy" decoding="async" src="" alt="" class="w-full max-h-72 object-cover">
+                    </figure>
+                    <h3 id="question-text" class="text-xl sm:text-2xl font-semibold text-gray-800 mb-6 leading-snug"></h3>
+
+                    <div id="options-container" class="space-y-3 mb-8">
+                        <!-- Options injected via JS -->
+                    </div>
+
+                    <div id="feedback-container" class="hidden p-4 rounded-lg mb-6 font-semibold flex items-start" aria-live="polite">
+                        <!-- Feedback injected via JS -->
+                    </div>
+
+                    <button id="next-btn" class="hidden w-full bg-brand text-white font-bold py-3 rounded-lg hover:bg-brand-dark transition shadow">
+                        Suivant <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+
+                <!-- Result Screen -->
+                <div id="result-screen" class="hidden text-center">
+                    <div id="result-icon" class="text-6xl mb-6">🏆</div>
+                    <h2 class="text-4xl font-bold font-serif mb-2">Quizz Terminé !</h2>
+                    <p class="text-xl text-gray-600 mb-6">Votre score : <span id="final-score" class="font-bold text-brand text-3xl">0</span> / <span id="total-questions" class="text-2xl">0</span></p>
+
+                    <p id="result-message" class="text-gray-600 mb-6 italic"></p>
+
+                    <div id="records" class="hidden text-left bg-gray-50 border border-gray-200 rounded-xl p-4 mb-8">
+                        <div class="text-xs font-bold uppercase tracking-wide text-gray-500 mb-2"><i class="fas fa-ranking-star text-amber-500 mr-1" aria-hidden="true"></i>Vos meilleurs scores sur cet appareil</div>
+                        <ol class="space-y-1 text-sm"></ol>
+                    </div>
+
+                    <div class="space-y-4">
+                        <button id="restart-btn" class="w-full bg-brand text-white font-bold py-3 rounded-lg hover:bg-brand-dark transition shadow">
+                            <i class="fas fa-redo mr-2"></i> Recommencer
+                        </button>
+                        <a id="reread-link" href="index.html#destinations" class="block w-full bg-gray-100 text-gray-700 font-bold py-3 rounded-lg hover:bg-gray-200 transition">
+                            <i class="fas fa-book-open mr-2"></i> Relire les carnets
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/site.js?v=20261204j"></script>
+    <script src="js/wow.js?v=20261204j"></script>
+    <script src="js/questions.js?v=20261204j"></script>
+    <script>
+        const SORTIES = QUIZ_SORTIES;
+        const questions = QUIZ_QUESTIONS;
+
+
+        // State (quizz.html?carnet=fds présélectionne un carnet)
+        const requested = new URLSearchParams(location.search).get('carnet');
+        let selectedSortie = SORTIES.some(s => s.id === requested) ? requested : 'all';
+        let activeQuestions = [];
+        let currentQuestionIndex = 0;
+        let score = 0;
+
+        // DOM Elements
+        const startScreen = document.getElementById('start-screen');
+        const questionScreen = document.getElementById('question-screen');
+        const resultScreen = document.getElementById('result-screen');
+        const sortiePicker = document.getElementById('sortie-picker');
+
+        const startBtn = document.getElementById('start-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const restartBtn = document.getElementById('restart-btn');
+
+        const questionText = document.getElementById('question-text');
+        const optionsContainer = document.getElementById('options-container');
+        const questionCounter = document.getElementById('question-counter');
+        const categoryBadge = document.getElementById('category-badge');
+        const progressBar = document.getElementById('progress-bar');
+        const feedbackContainer = document.getElementById('feedback-container');
+
+        const finalScoreEl = document.getElementById('final-score');
+        const totalQuestionsEl = document.getElementById('total-questions');
+        const resultMessage = document.getElementById('result-message');
+        const resultIcon = document.getElementById('result-icon');
+        const rereadLink = document.getElementById('reread-link');
+
+        const shuffle = arr => {
+            const a = [...arr];
+            for (let i = a.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [a[i], a[j]] = [a[j], a[i]];
+            }
+            return a;
+        };
+
+        // Sélecteur de carnet : n'apparaît que s'il y a plusieurs sorties
+        function renderPicker() {
+            if (SORTIES.length < 2) {
+                sortiePicker.classList.add('hidden');
+                return;
+            }
+            document.getElementById('picker-hint').classList.remove('hidden');
+            const choices = [{ id: 'all', label: 'Tous les carnets' }, ...SORTIES];
+            sortiePicker.innerHTML = choices.map(s => {
+                const count = s.id === 'all' ? questions.length : questions.filter(q => q.sortie === s.id).length;
+                const active = s.id === selectedSortie;
+                return `<button type="button" role="radio" aria-checked="${active}" data-sortie="${s.id}"
+                    class="px-4 py-2 rounded-full text-sm font-semibold border transition ${active ? 'bg-brand text-white border-brand' : 'bg-white text-gray-600 border-gray-200 hover:border-brand hover:text-brand'}">
+                    ${s.label} <span class="opacity-70">(${count})</span></button>`;
+            }).join('');
+        }
+        sortiePicker.addEventListener('click', e => {
+            const btn = e.target.closest('[data-sortie]');
+            if (!btn) return;
+            selectedSortie = btn.dataset.sortie;
+            renderPicker();
+            renderBest();
+        });
+
+        startBtn.addEventListener('click', startQuiz);
+        nextBtn.addEventListener('click', nextQuestion);
+        restartBtn.addEventListener('click', restartQuiz);
+
+        function startQuiz() {
+            const pool = selectedSortie === 'all' ? questions : questions.filter(q => q.sortie === selectedSortie);
+            activeQuestions = shuffle(pool);
+            totalQuestionsEl.textContent = activeQuestions.length;
+
+            startScreen.classList.add('hidden');
+            resultScreen.classList.add('hidden');
+            resultScreen.querySelector('.record-badge')?.remove();
+            questionScreen.classList.remove('hidden');
+            currentQuestionIndex = 0;
+            score = 0;
+            loadQuestion();
+        }
+
+        function loadQuestion() {
+            // Reset UI
+            feedbackContainer.classList.add('hidden');
+            nextBtn.classList.add('hidden');
+            optionsContainer.innerHTML = '';
+
+            const q = activeQuestions[currentQuestionIndex];
+
+            questionText.textContent = q.question;
+            // Photo de la question, si elle en a une
+            const fig = document.getElementById('question-photo');
+            fig.classList.toggle('hidden', !q.photo);
+            if (q.photo) { const im = fig.querySelector('img'); im.src = q.photo; im.alt = q.photoAlt || ''; }
+            questionCounter.textContent = `Question ${currentQuestionIndex + 1} / ${activeQuestions.length}`;
+            categoryBadge.textContent = q.category;
+
+            // Update Progress
+            const progress = (currentQuestionIndex / activeQuestions.length) * 100;
+            progressBar.style.width = `${progress}%`;
+
+            // Create Options (ordre mélangé, on garde l'index d'origine pour la correction)
+            const order = shuffle(q.options.map((_, i) => i));
+            order.forEach(originalIndex => {
+                const label = document.createElement('label');
+                label.className = "option-label p-4 border border-gray-200 rounded-lg flex items-center bg-white";
+                label.dataset.index = originalIndex;
+
+                const input = document.createElement('input');
+                input.type = 'radio';
+                input.name = 'current-question';
+                input.value = originalIndex;
+                input.className = "mr-4 h-5 w-5 accent-brand cursor-pointer flex-shrink-0";
+
+                const span = document.createElement('span');
+                span.textContent = q.options[originalIndex];
+                span.className = "text-base sm:text-lg text-gray-700";
+
+                label.appendChild(input);
+                label.appendChild(span);
+                optionsContainer.appendChild(label);
+
+                input.addEventListener('change', () => handleSelection(originalIndex, q));
+            });
+        }
+
+        function handleSelection(selectedIndex, questionData) {
+            // Disable all inputs
+            optionsContainer.querySelectorAll('input').forEach(input => {
+                input.disabled = true;
+                input.parentElement.classList.add('disabled', 'cursor-not-allowed');
+            });
+
+            const isCorrect = (selectedIndex === questionData.correctAnswer);
+            const labelFor = i => optionsContainer.querySelector(`label[data-index="${i}"]`);
+
+            // Highlight answers
+            labelFor(questionData.correctAnswer).classList.add('bg-green-50', 'border-green-500');
+
+            if (isCorrect) {
+                score++;
+                // Petite pluie de confettis sur la bonne réponse (js/wow.js)
+                const r = labelFor(selectedIndex).getBoundingClientRect();
+                window.wowConfetti?.(r.left + r.width / 2, r.top + r.height / 2, 40);
+                feedbackContainer.innerHTML = `<div class="mt-1 text-green-600 text-xl mr-3"><i class="fas fa-check-circle"></i></div>
+                                               <div><p class="text-green-800 font-bold mb-1">Bonne réponse !</p>
+                                               <p class="text-green-700 text-sm font-normal">${questionData.explanation}</p></div>`;
+                feedbackContainer.className = "p-4 rounded-lg mb-6 flex items-start bg-green-100";
+            } else {
+                labelFor(selectedIndex).classList.add('bg-red-50', 'border-red-500');
+                feedbackContainer.innerHTML = `<div class="mt-1 text-red-600 text-xl mr-3"><i class="fas fa-times-circle"></i></div>
+                                               <div><p class="text-red-800 font-bold mb-1">Mauvaise réponse.</p>
+                                               <p class="text-red-700 text-sm font-normal">${questionData.explanation}</p></div>`;
+                feedbackContainer.className = "p-4 rounded-lg mb-6 flex items-start bg-red-100";
+            }
+
+            feedbackContainer.classList.remove('hidden');
+
+            // Change button text if last question
+            if (currentQuestionIndex === activeQuestions.length - 1) {
+                nextBtn.innerHTML = 'Voir les résultats <i class="fas fa-trophy ml-2"></i>';
+            } else {
+                nextBtn.innerHTML = 'Suivant <i class="fas fa-arrow-right ml-2"></i>';
+            }
+
+            nextBtn.classList.remove('hidden');
+            nextBtn.focus({ preventScroll: true });
+        }
+
+        function nextQuestion() {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < activeQuestions.length) {
+                loadQuestion();
+            } else {
+                showResults();
+            }
+        }
+
+        function showResults() {
+            questionScreen.classList.add('hidden');
+            resultScreen.classList.remove('hidden');
+            progressBar.style.width = '100%';
+
+            finalScoreEl.textContent = score;
+            const isRecord = saveRecord(score, activeQuestions.length);
+            renderRecords(isRecord);
+
+            // Lien "relire" vers le carnet concerné quand un seul carnet est testé
+            const sortie = SORTIES.find(s => s.id === selectedSortie) || (SORTIES.length === 1 ? SORTIES[0] : null);
+            rereadLink.href = sortie ? sortie.page : 'index.html#destinations';
+            rereadLink.innerHTML = `<i class="fas fa-book-open mr-2"></i> ${sortie ? 'Relire le carnet ' + sortie.label : 'Relire les carnets'}`;
+
+            const percentage = score / activeQuestions.length;
+
+            if (percentage >= 0.6) setTimeout(() => window.wowConfetti?.(innerWidth / 2, innerHeight / 3, percentage === 1 ? 260 : 140), 250);
+            if (percentage === 1) {
+                resultIcon.textContent = "🏆";
+                resultMessage.textContent = "Parfait ! Vous maîtrisez parfaitement les enjeux du terrain.";
+            } else if (percentage >= 0.6) {
+                resultIcon.textContent = "👏";
+                resultMessage.textContent = "Très bon score. Les concepts principaux sont bien assimilés.";
+            } else {
+                resultIcon.textContent = "📚";
+                resultMessage.textContent = "Une relecture des carnets de voyage pourrait vous être utile !";
+            }
+        }
+
+        // ==========================================
+        // MEILLEURS SCORES (gardés sur l'appareil, rien n'est envoyé)
+        // ==========================================
+        const RECORDS_KEY = 'carnet-quizz-records';
+        const loadRecords = () => { try { return JSON.parse(localStorage.getItem(RECORDS_KEY)) || []; } catch (e) { return []; } };
+        const labelOf = id => id === 'all' ? 'Tous les carnets' : (SORTIES.find(s => s.id === id)?.label || id);
+        function saveRecord(points, total) {
+            const all = loadRecords();
+            const pct = points / total;
+            const best = Math.max(0, ...all.filter(r => r.sortie === selectedSortie).map(r => r.points / r.total));
+            all.push({ sortie: selectedSortie, points, total, date: new Date().toISOString().slice(0, 10) });
+            all.sort((a, b) => b.points / b.total - a.points / a.total || b.total - a.total);
+            try { localStorage.setItem(RECORDS_KEY, JSON.stringify(all.slice(0, 20))); } catch (e) {}
+            return pct > best && points > 0;
+        }
+        function renderRecords(isRecord) {
+            const box = document.getElementById('records');
+            const top = loadRecords().slice(0, 5);
+            box.classList.toggle('hidden', !top.length);
+            box.querySelector('ol').innerHTML = top.map((r, i) => `
+                <li class="flex items-center gap-3"><span class="w-6 text-center font-bold ${i === 0 ? 'text-amber-500' : 'text-gray-400'}">${i + 1}</span>
+                <span class="flex-1 text-gray-700">${labelOf(r.sortie)}</span>
+                <span class="font-bold text-brand">${r.points} / ${r.total}</span>
+                <span class="text-gray-400 text-xs w-20 text-right">${new Date(r.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}</span></li>`).join('');
+            if (isRecord) resultMessage.insertAdjacentHTML('beforebegin', '<p class="record-badge"><i class="fas fa-star mr-1"></i>Nouveau record !</p>');
+        }
+        function renderBest() {
+            const el = document.getElementById('best-score');
+            const mine = loadRecords().filter(r => r.sortie === selectedSortie);
+            el.classList.toggle('hidden', !mine.length);
+            if (mine.length) el.querySelector('span').textContent = `Votre meilleur score sur « ${labelOf(selectedSortie)} » : ${mine[0].points} / ${mine[0].total}`;
+        }
+
+        function restartQuiz() {
+            startQuiz();
+        }
+
+        renderPicker();
+        renderBest();
+    </script>
+</body>
+</html>

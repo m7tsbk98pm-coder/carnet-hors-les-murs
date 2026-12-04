@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnet de Voyage - Accueil</title>
+    <meta name="description" content="Carnet de voyage de nos sorties « Hors les Murs » à Grenoble École de Management : récits, analyses, photos et jeu 3D.">
+    <meta property="og:title" content="Carnet de Voyage - Explorations & Apprentissages">
+    <meta property="og:description" content="Récits, analyses et photos de nos sorties « Hors les Murs » à Grenoble EM.">
+    <meta property="og:image" content="assets/images/IMG_0978.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+    <script>try { if (localStorage.getItem('carnet-theme') === 'nuit') document.documentElement.classList.add('nuit'); } catch (e) {}</script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"></noscript>
+    <link rel="preload" as="image" href="assets/images/hero/IMG_0985-800.webp" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/hero/IMG_0985.webp" media="(min-width: 768px)" fetchpriority="high">
+    <!-- Image d'en-tête : version légère sur téléphone -->
+    <style>.hero-src { background-image: url('assets/images/hero/IMG_0985-800.webp'); } @media (min-width: 768px) { .hero-src { background-image: url('assets/images/hero/IMG_0985.webp'); } }</style>
+    <link rel="stylesheet" href="css/style.css?v=20261204j">
+    <link rel="stylesheet" href="css/tailwind.css?v=20261204j">
+</head>
+<body class="antialiased flex flex-col min-h-screen" data-page="accueil">
+
+    <div id="site-header"></div>
+
+    <!-- Hero : titre + mosaïque de photos des sorties -->
+    <header data-fx="constellation" class="relative overflow-hidden bg-brand-dark text-white">
+        <div class="absolute inset-0 opacity-25 bg-cover bg-center hero-src" aria-hidden="true"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-dark/90 to-brand-dark/40" aria-hidden="true"></div>
+
+        <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-24 grid lg:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <p class="text-indigo-200 text-xs sm:text-sm uppercase tracking-widest font-semibold mb-4">Grenoble École de Management • Hors les Murs 2026</p>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">Explorations<br>& Apprentissages</h1>
+                <p class="text-lg md:text-xl text-indigo-100 max-w-xl mb-10 font-light">Suivez nos aventures et nos analyses sur le terrain tout au long de l'année : des pistes de Chamrousse aux laboratoires et aux usines grenoblois.</p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="#destinations" class="inline-flex items-center bg-white text-brand-dark font-semibold px-7 py-3 rounded-full hover:bg-indigo-50 transition shadow-lg">
+                        Découvrir les carnets <i class="fas fa-arrow-down ml-2" aria-hidden="true"></i>
+                    </a>
+                    <a href="jeu.html" class="inline-flex items-center border border-white/50 text-white font-semibold px-7 py-3 rounded-full hover:bg-white/10 transition">
+                        <i class="fas fa-gamepad mr-2" aria-hidden="true"></i> Le Grand Jeu
+                    </a>
+                </div>
+            </div>
+
+            <!-- Mosaïque façon carnet de voyage -->
+            <div class="grid grid-cols-2 gap-4 sm:gap-5 max-w-xs sm:max-w-sm mx-auto lg:mr-0 lg:ml-auto" data-aos="fade-left" aria-label="Quelques souvenirs de nos sorties">
+                <figure class="polaroid -rotate-3 mt-6">
+                    <img src="assets/images/thumbs/IMG_0978.webp" width="480" height="640" alt="Le panorama sur Belledonne depuis Chamrousse" class="w-full aspect-[4/5] object-cover">
+                    <figcaption>Chamrousse, sept. 2026</figcaption>
+                </figure>
+                <figure class="polaroid rotate-2">
+                    <img src="assets/images/fds/thumbs/table-ronde-1.webp" width="480" height="640" alt="Table ronde de la Fête de la science à La Casemate" class="w-full aspect-[4/5] object-cover">
+                    <figcaption>La Casemate, oct. 2026</figcaption>
+                </figure>
+                <figure class="polaroid rotate-2 -mt-2 hidden sm:block">
+                    <img src="assets/images/thumbs/IMG_1024.webp" width="480" height="640" alt="Notre affiche du Pass VIP" class="w-full aspect-[4/5] object-cover">
+                    <figcaption>Notre Pass VIP</figcaption>
+                </figure>
+                <figure class="polaroid -rotate-2 -mt-8 hidden sm:block">
+                    <img src="assets/images/mastergrid/thumbs/hall-haute-tension.webp" width="480" height="640" alt="Le hall haute tension de MasterGrid" class="w-full aspect-[4/5] object-cover">
+                    <figcaption>MasterGrid, déc. 2026</figcaption>
+                </figure>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 py-16 flex-grow w-full">
+
+        <!-- Le projet + avancement -->
+        <section class="grid md:grid-cols-5 gap-8 items-center mb-20" data-aos="fade-up">
+            <div class="md:col-span-3">
+                <div class="text-brand font-bold uppercase text-xs tracking-widest mb-2"><i class="fas fa-route mr-2" aria-hidden="true"></i>Le projet</div>
+                <h2 class="text-3xl md:text-4xl text-gray-800 mb-4">Quatre étapes pour apprendre autrement</h2>
+                <p class="text-gray-600 text-lg leading-relaxed">Dans le cadre des sorties « Hors les Murs » de Grenoble École de Management, nous partons sur le terrain pour observer, rencontrer et analyser. Ce carnet en garde la trace : un récit par sortie, nos photos, notre regard et un quizz pour réviser.</p>
+            </div>
+            <div class="md:col-span-2 bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
+                <div class="flex items-baseline justify-between mb-3">
+                    <span class="font-semibold text-gray-700">Avancement du carnet</span>
+                    <span class="font-serif text-2xl font-bold text-brand">4 / 4</span>
+                </div>
+                <div class="h-3 rounded-full bg-gray-100 overflow-hidden mb-4" role="progressbar" aria-valuenow="4" aria-valuemin="0" aria-valuemax="4" aria-label="Sorties racontées">
+                    <div class="h-3 rounded-full bg-gradient-to-r from-brand to-orange-400" style="width: 100%"></div>
+                </div>
+                <ol class="grid grid-cols-4 gap-2 text-center text-xs font-semibold">
+                    <li class="text-brand"><i class="fas fa-circle-check text-lg block mb-1" aria-hidden="true"></i>Chamrousse</li>
+                    <li class="text-brand"><i class="fas fa-circle-check text-lg block mb-1" aria-hidden="true"></i>Fête de la Science</li>
+                    <li class="text-brand"><i class="fas fa-circle-check text-lg block mb-1" aria-hidden="true"></i>MasterGrid</li>
+                    <li class="text-brand"><i class="fas fa-circle-check text-lg block mb-1" aria-hidden="true"></i>Bilan</li>
+                </ol>
+            </div>
+        </section>
+
+        <div id="destinations" class="text-center mb-12 scroll-mt-24" data-aos="fade-up">
+            <h2 class="text-3xl md:text-4xl font-serif text-gray-800 mb-4">Nos Destinations</h2>
+            <p class="text-gray-500 max-w-2xl mx-auto">Retrouvez ci-dessous l'ensemble de nos rapports d'étonnement et carnets de voyage, trois sorties « Hors les Murs » et un bilan final du cours.</p>
+        </div>
+
+        <!-- Fil du voyage : se dessine au défilement -->
+        <div class="journey mb-10" data-journey aria-hidden="true">
+            <div class="journey-track"><div class="journey-fill"></div></div>
+            <div class="journey-stops">
+                <div class="journey-stop" style="--c:#2563eb"><span class="journey-dot"><i class="fas fa-mountain"></i></span><span class="journey-label">23 sept.<b>Chamrousse</b></span></div>
+                <div class="journey-stop" style="--c:#e11d48"><span class="journey-dot"><i class="fas fa-flask"></i></span><span class="journey-label">Oct.<b>Fête de la Science</b></span></div>
+                <div class="journey-stop" style="--c:#ea580c"><span class="journey-dot"><i class="fas fa-bolt"></i></span><span class="journey-label">3 déc.<b>MasterGrid</b></span></div>
+                <div class="journey-stop" style="--c:#3730a3"><span class="journey-dot"><i class="fas fa-flag-checkered"></i></span><span class="journey-label">Le bilan<b>Nos transitions</b></span></div>
+            </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Sortie 1 : Chamrousse -->
+            <a href="chamrousse.html" class="group flex flex-col bg-white rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-2 hover:shadow-2xl card-hover" data-aos="fade-up" data-aos-delay="100">
+                <div class="relative h-52 overflow-hidden">
+                    <img loading="lazy" decoding="async" src="assets/images/thumbs/IMG_0985.webp" width="640" height="480" alt="Vue sur le massif de Belledonne depuis Chamrousse" class="w-full h-full object-cover transition duration-500 card-img">
+                    <div class="absolute top-4 left-4 bg-brand text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">1</div>
+                    <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-brand shadow">
+                        <i class="fas fa-calendar-day mr-1" aria-hidden="true"></i> 23 sept. 2026
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="text-brand font-bold uppercase text-xs mb-2">Massif de Belledonne</div>
+                    <h3 class="text-xl font-serif font-bold text-gray-800 mb-2 group-hover:text-brand transition">Chamrousse : Héritage & Résilience</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-grow">Une analyse de la transition de la station face à l'urgence climatique et de sa stratégie de diversification 4 saisons.</p>
+                    <div class="flex items-center justify-between text-sm font-semibold">
+                        <span class="text-brand">Lire le carnet <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition" aria-hidden="true"></i></span>
+                        <span class="text-gray-400 font-normal text-xs">5 étapes</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Sortie 2 : Fête de la Science -->
+            <a href="fete-de-la-science.html" class="group flex flex-col bg-white rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-2 hover:shadow-2xl card-hover" data-aos="fade-up" data-aos-delay="200">
+                <div class="relative h-52 overflow-hidden">
+                    <img loading="lazy" decoding="async" src="assets/images/fds/thumbs/table-ronde-1.webp" width="480" height="640" alt="Table ronde de la Fête de la science à La Casemate" class="w-full h-full object-cover transition duration-500 card-img">
+                    <div class="absolute top-4 left-4 bg-brand text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">2</div>
+                    <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-brand shadow">
+                        <i class="fas fa-calendar-day mr-1" aria-hidden="true"></i> Oct. 2026
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="text-brand font-bold uppercase text-xs mb-2">Grenoble • Saveurs savantes</div>
+                    <h3 class="text-xl font-serif font-bold text-gray-800 mb-2 group-hover:text-brand transition">Fête de la Science : la science passe à table</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-grow">Une table ronde sur l'alimentation de demain et les stands du Parvis des sciences.</p>
+                    <div class="flex items-center justify-between text-sm font-semibold">
+                        <span class="text-brand">Lire le carnet <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition" aria-hidden="true"></i></span>
+                        <span class="text-gray-400 font-normal text-xs">4 étapes</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Sortie 3 : MasterGrid -->
+            <a href="mastergrid.html" class="group flex flex-col bg-white rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-2 hover:shadow-2xl card-hover" data-aos="fade-up" data-aos-delay="300">
+                <div class="relative h-52 overflow-hidden">
+                    <img loading="lazy" decoding="async" src="assets/images/mastergrid/thumbs/hall-haute-tension.webp" width="480" height="640" alt="Le hall d'exposition haute tension de MasterGrid" class="w-full h-full object-cover transition duration-500 card-img">
+                    <div class="absolute top-4 left-4 bg-brand text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">3</div>
+                    <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-brand shadow">
+                        <i class="fas fa-calendar-day mr-1" aria-hidden="true"></i> 3 déc. 2026
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="text-brand font-bold uppercase text-xs mb-2">Grenoble • Haute tension</div>
+                    <h3 class="text-xl font-serif font-bold text-gray-800 mb-2 group-hover:text-brand transition">MasterGrid : la haute tension à taille humaine</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-grow">Un siècle de savoir-faire, une RSE qui rapporte, le défi du gaz SF6 et une usine presque familiale.</p>
+                    <div class="flex items-center justify-between text-sm font-semibold">
+                        <span class="text-brand">Lire le carnet <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition" aria-hidden="true"></i></span>
+                        <span class="text-gray-400 font-normal text-xs">4 étapes</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Étape 4 : le bilan -->
+            <a href="conclusion.html" class="group flex flex-col bg-white rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-2 hover:shadow-2xl card-hover" data-aos="fade-up" data-aos-delay="400">
+                <div class="relative h-52 overflow-hidden">
+                    <img loading="lazy" decoding="async" src="assets/images/thumbs/IMG_0978.webp" width="480" height="640" alt="Le panorama sur Belledonne depuis Chamrousse" class="w-full h-full object-cover transition duration-500 card-img">
+                    <div class="absolute top-4 left-4 bg-brand text-white w-9 h-9 rounded-full flex items-center justify-center font-bold shadow">4</div>
+                    <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-brand shadow">
+                        <i class="fas fa-flag-checkered mr-1" aria-hidden="true"></i> Bilan
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="text-brand font-bold uppercase text-xs mb-2">Dernière étape • Le cours</div>
+                    <h3 class="text-xl font-serif font-bold text-gray-800 mb-2 group-hover:text-brand transition">Voyage au cœur des transitions : notre bilan</h3>
+                    <p class="text-gray-600 text-sm mb-4 flex-grow">Quatre thèmes, trois sorties et cinq regards : ce que nous retenons du cours et ce que nous voulons en faire.</p>
+                    <div class="flex items-center justify-between text-sm font-semibold">
+                        <span class="text-brand">Lire le bilan <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition" aria-hidden="true"></i></span>
+                        <span class="text-gray-400 font-normal text-xs">3 étapes</span>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+
+
+        <!-- Carte des sorties -->
+        <section class="mt-24" aria-labelledby="carte-titre">
+            <div class="text-center mb-8" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-xs tracking-widest mb-2"><i class="fas fa-map-location-dot mr-2" aria-hidden="true"></i>Le parcours</div>
+                <h2 id="carte-titre" class="text-3xl md:text-4xl font-serif text-gray-800 mb-3">Notre voyage sur la carte</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">Des sommets de Belledonne au Polygone scientifique : choisissez une étape pour vous y rendre.</p>
+            </div>
+            <div class="grid lg:grid-cols-3 gap-6 items-stretch" data-aos="fade-up">
+                <ol class="carte-list bg-white rounded-2xl shadow-sm border border-gray-100 p-3 space-y-1 order-2 lg:order-1" data-carte-list>
+                    <li><button type="button" data-lieu="chamrousse"><span class="carte-pin" style="--c:#2563eb">1</span><span><strong>Chamrousse</strong><small>23 sept. 2026 • station du Recoin</small></span></button></li>
+                    <li><button type="button" data-lieu="casemate"><span class="carte-pin" style="--c:#e11d48">2</span><span><strong>La Casemate</strong><small>8 oct. 2026 • table ronde</small></span></button></li>
+                    <li><button type="button" data-lieu="minatec"><span class="carte-pin" style="--c:#e11d48">2</span><span><strong>Maison Minatec</strong><small>Oct. 2026 • Parvis des sciences</small></span></button></li>
+                    <li><button type="button" data-lieu="mastergrid"><span class="carte-pin" style="--c:#ea580c">3</span><span><strong>MasterGrid</strong><small>3 déc. 2026 • siège et usine</small></span></button></li>
+                    <li class="pt-2"><button type="button" data-reset class="text-sm text-brand font-semibold justify-center"><i class="fas fa-expand mr-2" aria-hidden="true"></i>Voir tout le parcours</button></li>
+                </ol>
+                <div id="carte-sorties" class="carte-map lg:col-span-2 order-1 lg:order-2 rounded-2xl shadow-lg overflow-hidden border border-gray-100" role="region" aria-label="Carte des lieux de nos sorties"></div>
+            </div>
+        </section>
+
+        <!-- Carrousel 3D des souvenirs -->
+        <section class="mt-24" aria-labelledby="souvenirs-titre">
+            <div class="text-center mb-6" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-xs tracking-widest mb-2"><i class="fas fa-camera-retro mr-2" aria-hidden="true"></i>En images</div>
+                <h2 id="souvenirs-titre" class="text-3xl md:text-4xl font-serif text-gray-800 mb-3">Le manège des souvenirs</h2>
+                <p class="text-gray-500 max-w-xl mx-auto">Faites tourner le carrousel en glissant, et cliquez sur une photo pour l'ouvrir en grand.</p>
+            </div>
+            <div class="ring-stage" data-ring>
+                <div class="ring">
+                    <a href="assets/images/IMG_0978.webp" data-lightbox data-caption="Le panorama sur Belledonne (Chamrousse)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/thumbs/IMG_0978.webp" alt="Le panorama sur Belledonne" draggable="false"><span>Chamrousse</span></a>
+                    <a href="assets/images/fds/table-ronde-1.webp" data-lightbox data-caption="La table ronde à La Casemate (Fête de la Science)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/fds/thumbs/table-ronde-1.webp" alt="La table ronde à La Casemate" draggable="false"><span>Fête de la Science</span></a>
+                    <a href="assets/images/mastergrid/hall-haute-tension.webp" data-lightbox data-caption="Le hall haute tension (MasterGrid)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/mastergrid/thumbs/hall-haute-tension.webp" alt="Le hall haute tension" draggable="false"><span>MasterGrid</span></a>
+                    <a href="assets/images/IMG_0997.webp" data-lightbox data-caption="Les sommets de Belledonne (Chamrousse)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/thumbs/IMG_0997.webp" alt="Les sommets de Belledonne" draggable="false"><span>Chamrousse</span></a>
+                    <a href="assets/images/fds/camera-thermique-1.webp" data-lightbox data-caption="Voir la chaleur (Fête de la Science)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/fds/thumbs/camera-thermique-1.webp" alt="Voir la chaleur" draggable="false"><span>Fête de la Science</span></a>
+                    <a href="assets/images/mastergrid/psem-assemblage-1.webp" data-lightbox data-caption="Un poste blindé en assemblage (MasterGrid)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/mastergrid/thumbs/psem-assemblage-1.webp" alt="Un poste blindé en assemblage" draggable="false"><span>MasterGrid</span></a>
+                    <a href="assets/images/IMG_1001.webp" data-lightbox data-caption="Les remontées hors saison (Chamrousse)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/thumbs/IMG_1001.webp" alt="Les remontées hors saison" draggable="false"><span>Chamrousse</span></a>
+                    <a href="assets/images/fds/electrostatique-1.webp" data-lightbox data-caption="Les cheveux qui se dressent (Fête de la Science)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/fds/thumbs/electrostatique-1.webp" alt="Les cheveux qui se dressent" draggable="false"><span>Fête de la Science</span></a>
+                    <a href="assets/images/mastergrid/maquette-hexabloc.webp" data-lightbox data-caption="La maquette Hexabloc (MasterGrid)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/mastergrid/thumbs/maquette-hexabloc.webp" alt="La maquette Hexabloc" draggable="false"><span>MasterGrid</span></a>
+                    <a href="assets/images/IMG_1024.webp" data-lightbox data-caption="Notre affiche Pass VIP (Chamrousse)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/thumbs/IMG_1024.webp" alt="Notre affiche Pass VIP" draggable="false"><span>Chamrousse</span></a>
+                    <a href="assets/images/fds/stmicro-wafers.webp" data-lightbox data-caption="Du sable à la puce (Fête de la Science)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/fds/thumbs/stmicro-wafers.webp" alt="Du sable à la puce" draggable="false"><span>Fête de la Science</span></a>
+                    <a href="assets/images/mastergrid/tableau-securite.webp" data-lightbox data-caption="150 jours sans accident (MasterGrid)" draggable="false"><img loading="lazy" decoding="async" src="assets/images/mastergrid/thumbs/tableau-securite.webp" alt="150 jours sans accident" draggable="false"><span>MasterGrid</span></a>
+                </div>
+                <div class="ring-floor" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <!-- Équipe -->
+        <section class="mt-24 bg-white rounded-3xl shadow-sm border border-gray-100 p-8 md:p-12 grid lg:grid-cols-2 gap-10 items-center" data-aos="fade-up">
+            <div>
+                <div class="text-brand font-bold uppercase text-xs tracking-widest mb-2"><i class="fas fa-users mr-2" aria-hidden="true"></i>Qui sommes-nous ?</div>
+                <h2 class="text-3xl md:text-4xl font-serif text-gray-800 mb-4">Cinq regards sur le terrain</h2>
+                <p class="text-gray-600 mb-6">Timoté, Laura-Line, Bertille, Aubin et Killian : un groupe de Grenoble École de Management qui part à la rencontre des acteurs du territoire et partage ici ce qu'il en retient.</p>
+                <a href="equipe.html" class="inline-flex items-center text-brand font-semibold hover:text-brand-dark transition">
+                    Découvrir l'équipe <i class="fas fa-arrow-right ml-2" aria-hidden="true"></i>
+                </a>
+            </div>
+            <a href="equipe.html" id="team-avatars" class="flex flex-wrap justify-center lg:justify-end gap-3 sm:gap-4" aria-label="Voir la page de l'équipe">
+                <!-- Avatars générés à partir de TEAM (js/site.js) -->
+            </a>
+        </section>
+
+        <!-- Big Quiz CTA -->
+        <div class="mt-20 relative overflow-hidden bg-brand-light rounded-3xl p-8 md:p-16 text-center" data-aos="zoom-in">
+            <i class="fas fa-brain absolute -left-6 -bottom-8 text-[10rem] text-brand opacity-5" aria-hidden="true"></i>
+            <i class="fas fa-lightbulb absolute -right-4 -top-6 text-[8rem] text-orange-400 opacity-10" aria-hidden="true"></i>
+            <h2 class="relative text-3xl md:text-5xl font-serif font-bold text-brand-dark mb-6">Testez vos connaissances</h2>
+            <p class="relative text-lg text-gray-700 max-w-2xl mx-auto mb-8">Guidez une télécabine sur une maquette 3D de la région grenobloise et rallumez nos quatre étapes en répondant aux questions tirées de nos carnets.</p>
+            <a href="jeu.html" class="relative inline-block bg-brand text-white font-bold text-lg px-8 py-4 rounded-full shadow-lg hover:bg-brand-dark hover:shadow-xl transform hover:-translate-y-1 transition duration-300">
+                <i class="fas fa-play mr-2" aria-hidden="true"></i> Lancer le Grand Jeu 3D
+            </a>
+        </div>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        // Avatars de l'équipe (données dans js/site.js)
+        document.addEventListener('DOMContentLoaded', () => {
+            const slot = document.getElementById('team-avatars');
+            slot.innerHTML = TEAM.map(m => `
+                <div class="text-center" title="${m.name}">
+                    ${avatarHTML(m, 'w-16 h-16 sm:w-20 sm:h-20', 'text-xl sm:text-2xl')}
+                    <div class="text-xs font-semibold text-gray-600 mt-2">${m.name.split(' ')[0]}</div>
+                </div>`).join('');
+            watchPhotos(slot);
+        });
+    </script>
+    <script src="js/site.js?v=20261204j"></script>
+    <script src="js/carte.js?v=20261204j"></script>
+    <script src="js/wow.js?v=20261204j"></script>
+</body>
+</html>

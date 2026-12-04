@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnet de Voyage - MasterGrid</title>
+    <meta name="description" content="Visite de MasterGrid à Grenoble le 3 décembre 2026 : un siècle d'expertise haute tension, la RSE comme levier, l'enjeu du gaz SF6 et une usine à taille humaine.">
+    <meta property="og:title" content="MasterGrid : la haute tension à taille humaine">
+    <meta property="og:description" content="Carnet de voyage : visite de MasterGrid, spécialiste grenoblois des équipements haute tension, décembre 2026.">
+    <meta property="og:image" content="assets/images/mastergrid/hall-haute-tension.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+    <script>try { if (localStorage.getItem('carnet-theme') === 'nuit') document.documentElement.classList.add('nuit'); } catch (e) {}</script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="preload" as="image" href="assets/images/hero/hall-haute-tension-800.webp" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/hero/hall-haute-tension.webp" media="(min-width: 768px)" fetchpriority="high">
+    <!-- Image d'en-tête : version légère sur téléphone -->
+    <style>.hero-src { background-image: url('assets/images/hero/hall-haute-tension-800.webp'); } @media (min-width: 768px) { .hero-src { background-image: url('assets/images/hero/hall-haute-tension.webp'); } }</style>
+    <link rel="stylesheet" href="css/style.css?v=20261204j">
+    <link rel="stylesheet" href="css/tailwind.css?v=20261204j">
+</head>
+<body class="antialiased flex flex-col min-h-screen" data-page="carnets">
+
+    <div id="reading-progress" aria-hidden="true"></div>
+    <div id="site-header"></div>
+
+    <!-- Hero Section -->
+    <header data-fx="sparks" class="parallax overflow-hidden h-[85vh] min-h-[520px] flex items-center justify-center relative">
+        <div class="hero-bg" aria-hidden="true"><div class="hero-bg-img hero-src"></div></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-black/70"></div>
+        <div class="relative z-10 text-center px-4" data-aos="fade-up" data-aos-duration="1500">
+            <span class="text-white text-sm uppercase tracking-widest font-semibold mb-4 block">Carnet de Voyage • Grenoble • Décembre 2026</span>
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">MasterGrid :<br>la haute tension<br>à taille humaine</h1>
+            <p class="text-lg md:text-xl text-gray-200 max-w-2xl mx-auto mb-10 font-light">Héritière d'un siècle de savoir-faire grenoblois, une entreprise industrielle qui fait de la RSE un levier de croissance au service de la transition énergétique.</p>
+            <a href="#sommaire" class="inline-block bg-white text-gray-900 font-semibold px-8 py-3 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                Commencer le voyage <i class="fas fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce" aria-hidden="true">
+            <i class="fas fa-chevron-down text-white text-2xl"></i>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 py-16 w-full flex-grow">
+
+        <!-- Schéma 3D interactif : mis en avant, en premier dans le carnet -->
+        <section id="schema-3d" class="mb-16 md:mb-24 scroll-mt-24">
+            <div class="text-center mb-8" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-sm tracking-wide mb-2"><i class="fas fa-cube mr-2"></i>Schéma interactif 3D</div>
+                <h2 class="text-3xl md:text-4xl text-gray-800 mb-3">Dans les entrailles d'un poste blindé</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Un poste sous enveloppe métallique reconstitué en 3D à partir de ce que nous avons vu dans l'atelier. Faites-le tourner, cliquez sur les numéros et ouvrez l'intérieur.</p>
+            </div>
+            <div id="scene" class="grid lg:grid-cols-3 gap-6 items-start">
+                <div class="lg:col-span-2">
+                    <div data-scene-stage class="scene-stage h-[380px] sm:h-[460px] md:h-[540px] rounded-2xl shadow-lg border border-gray-100 bg-gradient-to-b from-slate-100 to-slate-200">
+                        <div data-scene-toolbar class="absolute top-3 left-3 right-3 z-10 flex flex-wrap gap-2"></div>
+                        <p class="absolute bottom-3 left-3 z-10 text-xs text-gray-500 bg-white/80 rounded-full px-3 py-1 pointer-events-none"><i class="fas fa-hand-pointer mr-1" aria-hidden="true"></i>Glissez pour tourner, pincez ou utilisez la molette pour zoomer</p>
+                    </div>
+                    <div data-scene-below class="mt-4 space-y-3"></div>
+                    <p class="mt-3 text-xs text-gray-400 italic">Schéma simplifié, inspiré des équipements photographiés pendant la visite : il ne s'agit pas d'un plan technique de MasterGrid.</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-4">
+                    <h3 class="text-xs uppercase tracking-widest font-bold text-gray-500 mb-2 px-2">Points à explorer</h3>
+                    <ol data-scene-list class="space-y-1 mb-4"></ol>
+                    <div data-scene-detail class="hidden border-t border-gray-100 pt-4 px-2" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="text-center mb-16" data-aos="fade-in">
+            <i class="fas fa-quote-left text-4xl text-gray-300 mb-4"></i>
+            <p class="text-xl md:text-2xl font-serif text-gray-600 italic max-w-3xl mx-auto">
+                « Je pensais que la RSE ne représentait qu'un coût pour les entreprises. J'ai découvert qu'elle pouvait être une ressource rentable. »
+            </p>
+        </section>
+
+        <!-- Infos de la sortie -->
+        <section class="mb-16 flex flex-wrap justify-center gap-3 text-sm" data-aos="fade-up">
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-calendar-day text-brand mr-2"></i>Visite du 3 décembre 2026</span>
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-bolt text-brand mr-2"></i>Équipements haute tension</span>
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-location-dot text-brand mr-2"></i>Siège et usine MasterGrid, Grenoble</span>
+        </section>
+
+        <!-- Sommaire -->
+        <nav id="sommaire" class="mb-24 scroll-mt-24" aria-label="Sommaire du carnet" data-aos="fade-up">
+            <h2 class="text-center text-xs uppercase tracking-widest font-sans font-bold text-gray-500 mb-6">Les quatre étapes du carnet</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="#post-1" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-bolt text-brand text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 1</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-brand">Un siècle de haute tension</div>
+                </a>
+                <a href="#post-2" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-seedling text-emerald-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 2</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-emerald-600">La RSE qui rapporte</div>
+                </a>
+                <a href="#post-3" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-wind text-sky-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 3</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-sky-600">Le défi du SF6</div>
+                </a>
+                <a href="#post-4" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-helmet-safety text-orange-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 4</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-orange-600">Dans l'atelier</div>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Post 1 -->
+        <article id="post-1" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div data-aos="fade-right">
+                    <div class="text-brand font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-bolt mr-2"></i>Étape 1 • L'entreprise</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">De Merlin Gerin à MasterGrid : un siècle de haute tension</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Le 3 décembre 2026, notre troisième sortie nous a conduits chez MasterGrid, une entreprise grenobloise spécialisée dans les équipements électriques haute tension. La visite s'est déroulée en deux temps : une présentation de l'entreprise et de son histoire, puis la découverte de la chaîne de production.
+                        </p>
+                        <p class="mt-4">
+                            Le nom est récent, mais le savoir-faire ne l'est pas. Tout commence en 1920 avec Merlin Gerin, figure historique de l'industrie électrique grenobloise. L'activité haute tension passe ensuite chez Schneider Electric, VA Tech puis Siemens, avant de prendre son indépendance en 2019 sous le nom de MasterGrid. Le site officiel revendique aujourd'hui plus de 550 collaborateurs et 25 agences en France et à l'international.
+                        </p>
+                        <p class="mt-4">
+                            MasterGrid est présente sur toute la chaîne de valeur de l'électricité. Ses clients couvrent la production, le transport et la distribution, l'infrastructure et l'industrie, ainsi que le facility management, sur les trois niveaux de tension : haute, moyenne et basse. Parmi ses clients, nos interlocuteurs ont cité de grands acteurs de l'énergie comme EDF ou la Compagnie nationale du Rhône. Son activité repose sur trois métiers : les services et produits propriétaires, les services aux produits d'autres fabricants, l'ingénierie et les solutions. Un chiffre résume son modèle : 60 % du chiffre d'affaires provient de la maintenance.
+                        </p>
+                        <p class="mt-4">
+                            Pour des étudiants en management, ce modèle est instructif. Plutôt que de vendre uniquement des équipements neufs, l'entreprise valorise la durée de vie de ceux qui existent : un poste électrique fonctionne pendant des décennies et doit être entretenu, rénové puis modernisé. Ce revenu récurrent rend l'entreprise plus résiliente. Il s'accompagne de cinq valeurs affichées : expertise, agilité, responsabilité, audace et esprit d'équipe. Nos interlocuteurs ont aussi souligné un changement important : du temps de Siemens, le grand groupe servait d'intermédiaire avec les clients ; devenue indépendante, MasterGrid traite désormais directement avec eux, ce qui la rapproche de leurs besoins.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-indigo-50 border-l-4 border-brand rounded-r-xl p-5">
+                        <div class="text-brand font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Ce qui a d'abord frappé Bertille, c'est qu'une entreprise industrielle ne vende pas un produit pour l'oublier ensuite : elle suit ses équipements tout au long de leur vie. Nous y voyons une forme concrète de sobriété : un équipement bien entretenu dure plus longtemps et se remplace moins souvent.</p>
+                    </aside>
+                </div>
+                <figure class="post-figure md:sticky md:top-28" data-aos="fade-left">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-brand transform translate-x-4 translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/mastergrid/explication-psem.webp" data-lightbox data-caption="Notre guide nous présente un poste sous enveloppe métallique, le cœur de métier de MasterGrid." class="block relative z-10"><img src="assets/images/mastergrid/explication-psem.webp" width="1500" height="2000" alt="Un guide de MasterGrid explique le fonctionnement d'un poste sous enveloppe métallique" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                        <div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded text-xs font-semibold z-20 shadow">Grenoble, 3 décembre</div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Notre guide nous présente un poste sous enveloppe métallique, le cœur de métier de MasterGrid.</span></figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <!-- Frise -->
+        <section class="mb-24 md:mb-32 bg-white p-6 md:p-10 rounded-2xl shadow-lg border border-gray-100" data-aos="fade-up" aria-labelledby="frise-titre">
+            <div class="text-center mb-8">
+                <h3 id="frise-titre" class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">Un siècle d'histoire, une frise</h3>
+                <p class="text-gray-500">D'après la présentation de l'entreprise et son site officiel</p>
+            </div>
+            <ol class="relative border-l-2 border-brand/30 ml-3 md:ml-6 space-y-6">
+                <li class="pl-6 relative"><span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand ring-4 ring-white"></span><div class="font-serif text-xl font-bold text-brand">1920</div><p class="text-gray-600">Fondation de Merlin Gerin à Grenoble.</p></li>
+                <li class="pl-6 relative"><span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand ring-4 ring-white"></span><div class="font-serif text-xl font-bold text-brand">1982</div><p class="text-gray-600">Mise en service du poste blindé 420 kV de Coulange (Ardèche), réalisé en technologie Hexabloc : sa maquette est exposée dans le hall.</p></li>
+                <li class="pl-6 relative"><span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand ring-4 ring-white"></span><div class="font-serif text-xl font-bold text-brand">1994 → 2005</div><p class="text-gray-600">L'activité haute tension passe successivement chez Schneider Electric (1994), VA Tech (2003) puis Siemens (2005).</p></li>
+                <li class="pl-6 relative"><span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-white"></span><div class="font-serif text-xl font-bold text-emerald-700">2019</div><p class="text-gray-600">Naissance de MasterGrid, à la suite du rachat des actifs haute tension de la marque Merlin Gerin.</p></li>
+                <li class="pl-6 relative"><span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-white"></span><div class="font-serif text-xl font-bold text-emerald-700">2021 → 2023</div><p class="text-gray-600">Premier bilan carbone (2021), acquisition d'Ircamex, spécialiste de la détection des fuites de SF6, puis lancement de la méthode ACT de transition bas carbone (décembre 2023).</p></li>
+                <li class="pl-6 relative"><span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-white"></span><div class="font-serif text-xl font-bold text-emerald-700">2025</div><p class="text-gray-600">Accord pour l'entrée du fonds Ardian comme actionnaire majoritaire, aux côtés de l'équipe dirigeante.</p></li>
+            </ol>
+        </section>
+
+        <!-- Post 2 -->
+        <article id="post-2" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <figure class="post-figure order-2 md:order-1 md:sticky md:top-28" data-aos="fade-right">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-emerald-500 transform -translate-x-4 translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/mastergrid/maquette-poste.webp" data-lightbox data-caption="La maquette du poste blindé 420 kV de Coulange, en service depuis 1982 : un parc existant à entretenir et à rénover." class="block relative z-10"><img src="assets/images/mastergrid/maquette-poste.webp" width="1500" height="2000" alt="Notre guide présente la maquette d'un poste électrique blindé" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>La maquette du poste blindé 420 kV de Coulange, en service depuis 1982 : un parc existant à entretenir et à rénover.</span></figcaption>
+                </figure>
+                <div class="order-1 md:order-2" data-aos="fade-left">
+                    <div class="text-emerald-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-seedling mr-2"></i>Étape 2 • RSE & finance durable</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">La RSE, un coût… ou un levier de croissance ?</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Une entreprise industrielle peut-elle être exemplaire en matière de responsabilité sociétale ? Chez MasterGrid, la RSE est pilotée au plus haut niveau, par un comité composé des dirigeants, des directeurs de business units et des responsables des fonctions support. Elle y est présentée comme un enjeu humain, mais aussi comme un enjeu économique.
+                        </p>
+                        <p class="mt-4">
+                            La démonstration la plus parlante est financière. L'entreprise a obtenu un prêt à impact positif, dont les conditions sont liées à trois indicateurs : la décarbonation, la réduction des déchets industriels banals et le nombre d'offres d'emploi en alternance. Ses choix l'aident à tenir ces objectifs : rénover des sites existants plutôt que d'en construire de nouveaux, et refuser de créer des sites pour des entreprises qui exploitent ou raffinent des énergies fossiles. En retour, elle accède à des prêts bancaires à des taux très intéressants.
+                        </p>
+                        <p class="mt-4">
+                            L'actionnaire joue aussi un rôle. MasterGrid est détenue majoritairement par un fonds d'investissement, Ardian, qui l'encourage à consacrer du temps et de l'argent à la RSE et lui demande un reporting régulier. Un bon dossier RSE aide en effet à remporter davantage d'appels d'offres. La démarche se mesure : premier bilan carbone en 2021, bilan interne réalisé avec l'outil Sweep en 2023, puis lancement fin 2023 de la méthode ACT, dans le cadre d'un accélérateur de Bpifrance et de l'ADEME. Le bilan carbone est désormais réalisé chaque année, et l'entreprise s'est engagée dans l'initiative SBTi pour aligner ses objectifs de réduction sur la science. Une charte encadre désormais l'usage de l'intelligence artificielle. Les actions couvrent cinq domaines : engagements sociétaux, mobilité, environnement, contribution locale, ainsi que santé et bien-être des salariés.
+                        </p>
+                        <p class="mt-4">
+                            Le volet social complète le tableau. L'entreprise accueille de nombreux alternants, 6 % des effectifs du groupe en 2023, et leur propose des CDI à l'issue de leur formation : 44 % sont embauchés selon le site de l'entreprise. Un investissement pour MasterGrid, et une vraie chance pour les étudiants.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-emerald-50 border-l-4 border-emerald-500 rounded-r-xl p-5">
+                        <div class="text-emerald-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Nous arrivions avec l'idée que la RSE est avant tout une contrainte coûteuse. Cette visite nous a montré l'inverse : taux d'emprunt plus bas, appels d'offres gagnés, actionnaire exigeant. Reste une question que nous nous posons : cette RSE serait-elle aussi ambitieuse si elle ne rapportait pas ?</p>
+                    </aside>
+                </div>
+            </div>
+        </article>
+
+        <!-- Chiffres clés -->
+        <section class="mb-24 md:mb-32 bg-white p-6 md:p-10 rounded-2xl shadow-lg border border-gray-100" data-aos="zoom-in">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">Ce que nous avons retenu, en chiffres</h3>
+                <p class="text-gray-500">Chiffres cités pendant la visite, relevés dans l'usine ou publiés par l'entreprise</p>
+            </div>
+
+            <div class="mb-10">
+                <h4 class="text-lg font-bold text-gray-800 mb-1">La sécurité, affichée à l'entrée de l'atelier</h4>
+                <p class="text-sm text-gray-500 mb-4">Tableau de sécurité relevé le jour de notre visite, le 3 décembre 2026</p>
+                <div class="space-y-3">
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold text-gray-700 mb-1"><span>Jours sans accident</span><span>150</span></div>
+                        <div class="h-4 rounded-full bg-gray-100 overflow-hidden"><div class="bar-fill h-4 rounded-full bg-orange-500" data-width="29" style="width:29%"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold text-gray-700 mb-1"><span>Record de jours sans accident</span><span>512</span></div>
+                        <div class="h-4 rounded-full bg-gray-100 overflow-hidden"><div class="bar-fill h-4 rounded-full bg-brand" data-width="100" style="width:100%"></div></div>
+                    </div>
+                </div>
+                <p class="text-sm text-gray-500 mt-3">Et 4 accidents depuis le 1<sup>er</sup> janvier : le compteur rappelle chaque jour que « la sécurité est l'affaire de tous ».</p>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="rounded-xl bg-brand-light p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-brand font-serif">+ <span data-count="120">120</span> M€</div>
+                    <div class="text-sm text-gray-600 mt-1">de chiffre d'affaires, dont 35 % à l'export, selon le site officiel</div>
+                </div>
+                <div class="rounded-xl bg-orange-50 p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-orange-700 font-serif"><span data-count="60">60</span> %</div>
+                    <div class="text-sm text-gray-600 mt-1">du chiffre d'affaires issu de la maintenance</div>
+                </div>
+                <div class="rounded-xl bg-sky-50 p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-sky-700 font-serif">≈ <span data-count="24000">24 000</span>×</div>
+                    <div class="text-sm text-gray-600 mt-1">plus réchauffant que le CO<sub>2</sub> : le gaz SF6</div>
+                </div>
+                <div class="rounded-xl bg-emerald-50 p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-emerald-700 font-serif"><span data-count="44">44</span> %</div>
+                    <div class="text-sm text-gray-600 mt-1">des alternants embauchés à l'issue de leur alternance</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Post 3 -->
+        <article id="post-3" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div data-aos="fade-right">
+                    <div class="text-sky-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-wind mr-2"></i>Étape 3 • Transition énergétique</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">SF6 : le gaz invisible qui pèse lourd</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            C'est l'une des grandes découvertes de la journée : l'existence du SF6, ou hexafluorure de soufre. Ce gaz est un excellent isolant électrique. Enfermé dans les enveloppes métalliques des postes blindés, il permet de faire tenir des équipements à très haute tension dans un espace bien plus réduit qu'un poste classique installé à l'air libre.
+                        </p>
+                        <p class="mt-4">
+                            Son revers est redoutable. Le SF6 est le gaz à effet de serre le plus puissant connu : environ 24 000 fois plus réchauffant que le CO<sub>2</sub> à quantité égale, et il persiste plus de 3 000 ans dans l'atmosphère. La moindre fuite compte, et la présentation du bilan carbone de l'entreprise l'a d'ailleurs placé parmi ses principaux postes d'impact. Dans l'atelier, nous avons vu les chariots de traitement qui servent à récupérer et à recycler ce gaz lors des opérations de maintenance, et des bouteilles étiquetées UN 1080, le code de transport du SF6.
+                        </p>
+                        <p class="mt-4">
+                            Pour MasterGrid, l'enjeu est à la fois environnemental et stratégique. L'entreprise agit sur plusieurs fronts : détecter les fuites (elle a racheté en 2021 Ircamex, spécialiste du sujet), confiner les rejets grâce à des systèmes sur mesure, récupérer et recycler le gaz usagé, former et certifier dans son centre agréé les professionnels qui le manipulent, et innover pour développer des technologies alternatives. Elle mène une stratégie de décarbonation en quatre axes et privilégie des fournisseurs majoritairement européens. Le contexte réglementaire accélère le mouvement : le règlement européen sur les gaz fluorés de 2024 organise la sortie progressive du SF6 dans les appareillages électriques neufs, dès 2026 pour la moyenne tension et jusqu'au début des années 2030 pour la haute tension.
+                        </p>
+                        <p class="mt-4">
+                            Vu sous l'angle du management, une contrainte réglementaire devient ici une opportunité de marché : chaque poste installé devra être surveillé, réparé ou remplacé par une technologie plus propre. Les entreprises qui maîtrisent le confinement du gaz et les solutions de remplacement auront une longueur d'avance.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-sky-50 border-l-4 border-sky-500 rounded-r-xl p-5">
+                        <div class="text-sky-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Nous ignorions tout de ce gaz avant la visite. Il nous a fait prendre conscience d'un paradoxe : le réseau électrique, pilier de la transition énergétique, repose en partie sur l'un des gaz les plus nocifs pour le climat. Le chantier de son remplacement nous paraît aussi immense qu'indispensable. Bertille en tire une leçon plus large : nous aurons besoin de beaucoup plus d'électricité pour les voitures, le chauffage ou l'industrie, et le développement durable passe aussi par tout ce qui l'achemine jusqu'à nous.</p>
+                    </aside>
+                </div>
+                <figure class="post-figure md:sticky md:top-28" data-aos="fade-left">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-sky-400 transform translate-x-4 -translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/mastergrid/chariot-sf6.webp" data-lightbox data-caption="Un chariot de traitement du gaz SF6, utilisé pour récupérer le gaz lors de la maintenance des postes." class="block relative z-10"><img src="assets/images/mastergrid/chariot-sf6.webp" width="1500" height="2000" alt="Chariot orange de traitement du gaz SF6 dans l'atelier" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                        <div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded text-xs font-semibold z-20 shadow">Traitement du SF6</div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Un chariot de traitement du gaz SF6, utilisé pour récupérer le gaz lors de la maintenance des postes.</span></figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <!-- Post 4 -->
+        <article id="post-4" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <figure class="post-figure order-2 md:order-1 md:sticky md:top-28" data-aos="fade-right">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-orange-500 transform -translate-x-4 -translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/mastergrid/tableau-securite.webp" data-lightbox data-caption="À l'entrée de l'atelier, le compteur de jours sans accident, le 3 décembre 2026." class="block relative z-10"><img src="assets/images/mastergrid/tableau-securite.webp" width="1500" height="2000" alt="Tableau de sécurité affichant 150 jours sans accident et un record de 512 jours" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                        <div class="absolute top-4 left-4 bg-orange-100 text-orange-800 px-3 py-1 rounded text-xs font-bold z-20 shadow flex items-center">
+                            <i class="fas fa-helmet-safety mr-2"></i> 150 jours sans accident
+                        </div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>À l'entrée de l'atelier, le compteur de jours sans accident, le 3 décembre 2026.</span></figcaption>
+                </figure>
+                <div class="order-1 md:order-2" data-aos="fade-left">
+                    <div class="text-orange-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-helmet-safety mr-2"></i>Étape 4 • Production & sécurité</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Dans l'atelier : une usine presque familiale</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Deuxième temps de la visite : la chaîne de production. Avec plus de 120 millions d'euros de chiffre d'affaires et des normes de sécurité omniprésentes, nous nous attendions à une usine automatisée et impersonnelle. Nous avons découvert l'inverse : une atmosphère presque familiale, loin de l'image que nous nous en faisions.
+                        </p>
+                        <p class="mt-4">
+                            Une grande partie du travail est réalisée à la main, avec minutie. Dans chaque zone, des techniciens assemblent les sectionneurs et les isolateurs, règlent les mécanismes de commande ou montent, perchés sur des escabeaux, les longues enveloppes grises des postes blindés. Ces équipements partent ensuite vers des clients en France comme à l'export. Le rythme est lent, mais c'est le prix de la précision : un défaut sur un équipement à plusieurs centaines de milliers de volts ne pardonne pas.
+                        </p>
+                        <p class="mt-4">
+                            L'organisation est visible partout. Un grand tableau suit chaque équipement à travers ses étapes, du montage aux essais mécaniques et diélectriques, puis à la finition et à l'expédition ; un smiley vert signale chaque étape tenue. Des garde-corps jaunes délimitent les postes de travail, et des panneaux bilingues signalent chaque zone, comme le montage des sectionneurs ou les tests d'étanchéité. Des écrans affichent le planning de la semaine. Surtout, un compteur accueille les équipes : le jour de notre passage, il indiquait 150 jours sans accident, pour un record de 512 jours, et quatre accidents depuis le 1<sup>er</sup> janvier.
+                        </p>
+                        <p class="mt-4">
+                            Ce management visuel rappelle les principes du lean que nous étudions en cours : rendre l'information immédiatement lisible pour que chacun puisse agir. Afficher ses accidents, c'est aussi accepter la transparence sur ses propres faiblesses. Ici, la sécurité n'est pas un simple slogan affiché au mur : elle se compte, jour après jour, sous les yeux de tous.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-orange-50 border-l-4 border-orange-500 rounded-r-xl p-5">
+                        <div class="text-orange-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Ce travail manuel, lent et précis, nous a paru valorisant pour les personnes qui le réalisent. Le compteur d'accidents nous a surpris : il montre que l'humain occupe une place centrale dans l'entreprise, une valeur à laquelle nous sommes particulièrement attachés.</p>
+                    </aside>
+                </div>
+            </div>
+        </article>
+
+        <!-- Avant / après -->
+        <section class="mb-24 md:mb-32" aria-labelledby="avant-apres-titre">
+            <div class="text-center mb-8" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-xs tracking-widest mb-2"><i class="fas fa-arrows-rotate mr-2" aria-hidden="true"></i>Notre regard a changé</div>
+                <h3 id="avant-apres-titre" class="text-2xl md:text-3xl font-bold text-gray-800">Avant / après la visite</h3>
+            </div>
+            <div class="avant-apres" data-reveal-pair>
+                <div class="aa-card aa-avant">
+                    <div class="aa-label"><i class="fas fa-cloud mr-2" aria-hidden="true"></i>Avant, nous pensions</div>
+                    <p>« La RSE, c'est un coût pour les entreprises. Et une usine haute tension, un lieu automatisé et impersonnel. »</p>
+                </div>
+                <div class="aa-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></div>
+                <div class="aa-card aa-apres">
+                    <div class="aa-label"><i class="fas fa-lightbulb mr-2" aria-hidden="true"></i>Après, nous savons</div>
+                    <p>La RSE fait baisser les taux d'emprunt et gagner des appels d'offres. Et dans l'atelier, où tout se monte à la main, règne une ambiance presque familiale.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galerie -->
+        <section id="galerie" class="mb-24 scroll-mt-24">
+            <div class="text-center mb-10" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-sm tracking-wide mb-2"><i class="fas fa-camera mr-2"></i>Carnet photo</div>
+                <h2 class="text-3xl md:text-4xl text-gray-800 mb-3">MasterGrid en images</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Notre sélection, du hall d'exposition à l'atelier. Cliquez sur une photo pour l'agrandir.</p>
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-800 mb-4"><i class="fas fa-bolt text-brand mr-2"></i>Le hall : matériels et maquettes</h3>
+            <div class="columns-2 md:columns-3 gap-4 mb-12">
+                <a href="assets/images/mastergrid/hall-haute-tension.webp" data-lightbox data-caption="Le hall d'exposition et ses équipements haute tension" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/hall-haute-tension.webp" width="480" height="640" alt="Hall d'exposition avec des équipements haute tension" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/maquette-hexabloc.webp" data-lightbox data-caption="Maquette d'un poste blindé Hexabloc, isolé au SF6" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/maquette-hexabloc.webp" width="480" height="640" alt="Maquette d'un poste blindé Hexabloc" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/isolateurs.webp" data-lightbox data-caption="Des isolateurs prêts à être montés" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/isolateurs.webp" width="480" height="640" alt="Isolateurs posés sur un support jaune" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/maquette-poste.webp" data-lightbox data-caption="Le poste de Coulange (Ardèche), 420 kV, au 1/70e" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/maquette-poste.webp" width="480" height="640" alt="Maquette du poste blindé de Coulange" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/explication-psem.webp" data-lightbox data-caption="Explications devant un poste sous enveloppe métallique" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/explication-psem.webp" width="480" height="640" alt="Notre guide devant un poste sous enveloppe métallique" class="w-full" loading="lazy">
+                </a>
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-800 mb-4"><i class="fas fa-screwdriver-wrench text-orange-600 mr-2"></i>Dans l'atelier</h3>
+            <div class="columns-2 md:columns-3 gap-4 mb-12">
+                <a href="assets/images/mastergrid/atelier-production.webp" data-lightbox data-caption="Vue d'ensemble de l'atelier de production" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/atelier-production.webp" width="480" height="640" alt="Allée centrale de l'atelier de production" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/montage-sectionneurs.webp" data-lightbox data-caption="La zone de montage des sectionneurs et des isolateurs" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/montage-sectionneurs.webp" width="480" height="640" alt="Techniciens au poste de montage des sectionneurs" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/mecanisme-commande.webp" data-lightbox data-caption="Un mécanisme de commande, réglé à la main" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/mecanisme-commande.webp" width="480" height="640" alt="Mécanisme de commande en cours de réglage" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/montage-psem.webp" data-lightbox data-caption="Montage d'un poste blindé, perché sur un escabeau" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/montage-psem.webp" width="480" height="640" alt="Technicien sur un escabeau montant un poste blindé" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/psem-assemblage-1.webp" data-lightbox data-caption="Un poste blindé en cours d'assemblage" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/psem-assemblage-1.webp" width="480" height="640" alt="Poste blindé en cours d'assemblage, aux enveloppes grises et jaunes" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/psem-assemblage-2.webp" data-lightbox data-caption="Les enveloppes métalliques prennent forme" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/psem-assemblage-2.webp" width="480" height="640" alt="Vue d'ensemble d'un poste blindé en assemblage" class="w-full" loading="lazy">
+                </a>
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-800 mb-4"><i class="fas fa-helmet-safety text-sky-600 mr-2"></i>Sécurité, pilotage et SF6</h3>
+            <div class="columns-2 md:columns-3 gap-4">
+                <a href="assets/images/mastergrid/tableau-securite.webp" data-lightbox data-caption="« La sécurité est l'affaire de tous » : 150 jours sans accident" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/tableau-securite.webp" width="480" height="640" alt="Compteur de jours sans accident" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/tableau-suivi.webp" data-lightbox data-caption="Management visuel : chaque étape de fabrication tenue reçoit son smiley vert" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/tableau-suivi.webp" width="480" height="640" alt="Tableau de suivi de production couvert de smileys verts" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/planning-atelier.webp" data-lightbox data-caption="Le planning de la semaine, affiché sur écran" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/planning-atelier.webp" width="480" height="640" alt="Notre guide montre le planning de l'atelier sur un écran" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/chariot-sf6.webp" data-lightbox data-caption="Un chariot de traitement du gaz SF6" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/chariot-sf6.webp" width="480" height="640" alt="Chariot de traitement du gaz SF6" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/mastergrid/bouteille-sf6.webp" data-lightbox data-caption="Une bouteille de SF6 (code UN 1080)" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/mastergrid/thumbs/bouteille-sf6.webp" width="480" height="640" alt="Bouteille verte de gaz SF6 à côté d'un chariot" class="w-full" loading="lazy">
+                </a>
+            </div>
+        </section>
+
+        <!-- Sources -->
+        <section class="mb-16 bg-gray-50 border border-gray-200 rounded-2xl p-6 text-sm text-gray-600" data-aos="fade-up">
+            <h3 class="text-lg font-bold text-gray-800 mb-3"><i class="fas fa-link mr-2 text-gray-400"></i>Sources</h3>
+            <p class="mb-3">Ce carnet s'appuie sur nos notes et retours d'expérience de la visite, complétés par les sources suivantes :</p>
+            <ul class="space-y-1 list-disc pl-5">
+                <li><a class="text-brand hover:underline" href="https://www.mastergrid.com/societe/" target="_blank" rel="noopener">MasterGrid : la société (histoire, chiffres, valeurs)</a></li>
+                <li><a class="text-brand hover:underline" href="https://www.mastergrid.com/metiers/produits/" target="_blank" rel="noopener">MasterGrid : produits et solutions SF6 (détection, confinement, récupération, formation)</a></li>
+                <li><a class="text-brand hover:underline" href="https://www.mastergrid.com/engagements/" target="_blank" rel="noopener">MasterGrid : nos engagements (RSE, alternance, méthode ACT)</a></li>
+                <li><a class="text-brand hover:underline" href="https://www.lejournaldesentreprises.com/article/le-fonds-ardian-en-passe-de-reprendre-la-majorite-de-leti-grenobloise-mastergrid-2120633" target="_blank" rel="noopener">Le Journal des entreprises : le fonds Ardian en passe de reprendre la majorité de MasterGrid (mai 2025)</a></li>
+                <li><a class="text-brand hover:underline" href="https://www.bafu.admin.ch/fr/gaz-isolants-dans-des-appareils-et-installations-electriques" target="_blank" rel="noopener">Office fédéral suisse de l'environnement : le SF6 dans les installations électriques</a></li>
+                <li><a class="text-brand hover:underline" href="https://eur-lex.europa.eu/eli/reg/2024/573/oj" target="_blank" rel="noopener">Règlement (UE) 2024/573 relatif aux gaz à effet de serre fluorés</a></li>
+            </ul>
+        </section>
+
+        <!-- Suite du voyage -->
+        <section aria-label="Suite du voyage" data-aos="fade-up">
+            <a href="jeu.html?station=mastergrid" class="flex items-center justify-center bg-brand text-white font-semibold px-6 py-4 rounded-xl hover:bg-brand-dark transition shadow mb-6">
+                <i class="fas fa-gamepad mr-3" aria-hidden="true"></i> Tester mes connaissances sur MasterGrid
+            </a>
+            <div id="carnet-nav" data-carnet="mastergrid"></div>
+        </section>
+
+    </main>
+
+    <div id="site-footer" data-tags="RSE & finance durable|Transition énergétique|Management visuel & sécurité"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/site.js?v=20261204j"></script>
+    <script src="js/wow.js?v=20261204j"></script>
+    <script>
+        // Animation des barres et compteurs quand ils apparaissent à l'écran
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if ('IntersectionObserver' in window && !reduce) {
+            document.querySelectorAll('.bar-fill').forEach(bar => {
+                bar.style.width = '0%';
+                bar.style.transition = 'width 1.2s ease-out';
+            });
+            const countUp = el => {
+                const target = Number(el.dataset.count);
+                const start = performance.now();
+                const step = now => {
+                    const p = Math.min((now - start) / 1200, 1);
+                    el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('fr-FR');
+                    if (p < 1) requestAnimationFrame(step);
+                };
+                requestAnimationFrame(step);
+            };
+            const io = new IntersectionObserver(entries => entries.forEach(e => {
+                if (!e.isIntersecting) return;
+                if (e.target.classList.contains('bar-fill')) e.target.style.width = e.target.dataset.width + '%';
+                else countUp(e.target);
+                io.unobserve(e.target);
+            }), { threshold: 0.5 });
+            document.querySelectorAll('.bar-fill, [data-count]').forEach(el => io.observe(el));
+        }
+    </script>
+    <script src="js/scene3d.js?v=20261204j"></script>
+    <script src="js/schema-mastergrid.js?v=20261204j"></script>
+</body>
+</html>

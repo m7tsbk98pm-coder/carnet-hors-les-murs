@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnet de Voyage - Bilan : Voyage au cœur des transitions</title>
+    <meta name="description" content="Le bilan de notre cours « Voyage au cœur des transitions » : quatre thèmes, trois sorties sur le terrain et cinq regards sur ce que nous en retenons.">
+    <meta property="og:title" content="Voyage au cœur des transitions : notre bilan">
+    <meta property="og:description" content="Carnet de voyage : ce que le cours et nos trois sorties (Chamrousse, Fête de la Science, MasterGrid) nous ont appris.">
+    <meta property="og:image" content="assets/images/IMG_0978.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+    <script>try { if (localStorage.getItem('carnet-theme') === 'nuit') document.documentElement.classList.add('nuit'); } catch (e) {}</script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="preload" as="image" href="assets/images/hero/IMG_0978-800.webp" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/hero/IMG_0978.webp" media="(min-width: 768px)" fetchpriority="high">
+    <!-- Image d'en-tête : version légère sur téléphone -->
+    <style>.hero-src { background-image: url('assets/images/hero/IMG_0978-800.webp'); } @media (min-width: 768px) { .hero-src { background-image: url('assets/images/hero/IMG_0978.webp'); } }</style>
+    <link rel="stylesheet" href="css/style.css?v=20261204j">
+    <link rel="stylesheet" href="css/tailwind.css?v=20261204j">
+</head>
+<body class="antialiased flex flex-col min-h-screen" data-page="carnets">
+
+    <div id="reading-progress" aria-hidden="true"></div>
+    <div id="site-header"></div>
+
+    <!-- Hero Section -->
+    <header data-fx="fireflies" class="parallax overflow-hidden h-[85vh] min-h-[520px] flex items-center justify-center relative">
+        <div class="hero-bg" aria-hidden="true"><div class="hero-bg-img hero-src"></div></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-black/70"></div>
+        <div class="relative z-10 text-center px-4" data-aos="fade-up" data-aos-duration="1500">
+            <span class="text-white text-sm uppercase tracking-widest font-semibold mb-4 block">Carnet de Voyage • Dernière étape • Décembre 2026</span>
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">Voyage au cœur<br>des transitions :<br>notre bilan</h1>
+            <p class="text-lg md:text-xl text-gray-200 max-w-2xl mx-auto mb-10 font-light">Quatre thèmes de cours, trois sorties sur le terrain, cinq regards : ce que ce voyage nous a appris, et ce que nous voulons en faire.</p>
+            <a href="#sommaire" class="inline-block bg-white text-gray-900 font-semibold px-8 py-3 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                Commencer le voyage <i class="fas fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce" aria-hidden="true">
+            <i class="fas fa-chevron-down text-white text-2xl"></i>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 py-16 w-full flex-grow">
+
+        <!-- Schéma 3D interactif : mis en avant, en premier dans le carnet -->
+        <section id="schema-3d" class="mb-16 md:mb-24 scroll-mt-24">
+            <div class="text-center mb-8" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-sm tracking-wide mb-2"><i class="fas fa-cube mr-2"></i>Schéma interactif 3D</div>
+                <h2 class="text-3xl md:text-4xl text-gray-800 mb-3">Trois sorties, quatre thèmes : tout est lié</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">La matrice du cours en volume (son tableau détaillé est <a href="#matrice" class="text-brand underline">plus bas</a>). Au centre, les quatre thèmes du cours ; autour, nos trois sorties. Cliquez sur un numéro : seuls ses liens restent allumés.</p>
+            </div>
+            <div id="scene" class="grid lg:grid-cols-3 gap-6 items-start">
+                <div class="lg:col-span-2">
+                    <div data-scene-stage class="scene-stage h-[380px] sm:h-[460px] md:h-[540px] rounded-2xl shadow-lg border border-gray-100 bg-gradient-to-b from-indigo-50 to-slate-200">
+                        <div data-scene-toolbar class="absolute top-3 left-3 right-3 z-10 flex flex-wrap gap-2"></div>
+                        <p class="absolute bottom-3 left-3 z-10 text-xs text-gray-500 bg-white/80 rounded-full px-3 py-1 pointer-events-none"><i class="fas fa-hand-pointer mr-1" aria-hidden="true"></i>Glissez pour tourner, pincez ou utilisez la molette pour zoomer</p>
+                    </div>
+                    <div data-scene-below class="mt-4 space-y-3"></div>
+                    <p class="mt-3 text-xs text-gray-400 italic">Représentation symbolique : chaque arc relie une sortie à un thème, d'après notre matrice.</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-4">
+                    <h3 class="text-xs uppercase tracking-widest font-bold text-gray-500 mb-2 px-2">Points à explorer</h3>
+                    <ol data-scene-list class="space-y-1 mb-4"></ol>
+                    <div data-scene-detail class="hidden border-t border-gray-100 pt-4 px-2" aria-live="polite"></div>
+                </div>
+            </div>
+            <!-- Photos ouvertes depuis le schéma (visionneuse) -->
+            <div hidden>
+                <a href="assets/images/IMG_0978.webp" data-lightbox data-caption="Le panorama sur Belledonne depuis Chamrousse." tabindex="-1"></a>
+                <a href="assets/images/fds/table-ronde-1.webp" data-lightbox data-caption="La table ronde à La Casemate." tabindex="-1"></a>
+                <a href="assets/images/mastergrid/hall-haute-tension.webp" data-lightbox data-caption="Le hall haute tension de MasterGrid." tabindex="-1"></a>
+                <a href="assets/images/mastergrid/bouteille-sf6.webp" data-lightbox data-caption="Une bouteille de SF6 chez MasterGrid." tabindex="-1"></a>
+                <a href="assets/images/IMG_0991.webp" data-lightbox data-caption="Un panneau de sensibilisation dans les espaces protégés de Chamrousse." tabindex="-1"></a>
+                <a href="assets/images/fds/stmicro-wafers.webp" data-lightbox data-caption="Des plaquettes de silicium sur le stand de STMicroelectronics." tabindex="-1"></a>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="text-center mb-16" data-aos="fade-in">
+            <i class="fas fa-quote-left text-4xl text-gray-300 mb-4"></i>
+            <p class="text-xl md:text-2xl font-serif text-gray-600 italic max-w-3xl mx-auto">
+                « Les transitions ne sont pas seulement des mots dans un cours : ce sont des choix que des gens font tous les jours, avec des difficultés et des compromis. »
+            </p>
+        </section>
+
+        <!-- Infos -->
+        <section class="mb-16 flex flex-wrap justify-center gap-3 text-sm" data-aos="fade-up">
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-book-open text-brand mr-2"></i>Cours « Voyage au cœur des transitions »</span>
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-route text-brand mr-2"></i>3 sorties, de septembre à décembre 2026</span>
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-users text-brand mr-2"></i>5 regards</span>
+        </section>
+
+        <!-- Polaroïds des trois sorties -->
+        <section class="mb-20 flex flex-wrap justify-center gap-6" data-aos="fade-up" aria-label="Souvenirs de nos trois sorties">
+            <figure class="polaroid -rotate-3 w-40 sm:w-48">
+                <img loading="lazy" decoding="async" src="assets/images/thumbs/IMG_0978.webp" width="480" height="640" alt="Le panorama sur Belledonne depuis Chamrousse" class="w-full aspect-[4/5] object-cover">
+                <figcaption>Chamrousse, sept.</figcaption>
+            </figure>
+            <figure class="polaroid rotate-2 w-40 sm:w-48 sm:mt-6">
+                <img loading="lazy" decoding="async" src="assets/images/fds/thumbs/table-ronde-1.webp" width="480" height="640" alt="Table ronde de la Fête de la science à La Casemate" class="w-full aspect-[4/5] object-cover">
+                <figcaption>La Casemate, oct.</figcaption>
+            </figure>
+            <figure class="polaroid -rotate-2 w-40 sm:w-48">
+                <img loading="lazy" decoding="async" src="assets/images/mastergrid/thumbs/hall-haute-tension.webp" width="480" height="640" alt="Le hall haute tension de MasterGrid" class="w-full aspect-[4/5] object-cover">
+                <figcaption>MasterGrid, déc.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Sommaire -->
+        <nav id="sommaire" class="mb-24 scroll-mt-24" aria-label="Sommaire du bilan" data-aos="fade-up">
+            <h2 class="text-center text-xs uppercase tracking-widest font-sans font-bold text-gray-500 mb-6">Les trois étapes du bilan</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <a href="#post-1" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-diagram-project text-brand text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 1</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-brand">Tout est lié</div>
+                </a>
+                <a href="#post-2" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-shoe-prints text-emerald-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 2</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-emerald-600">Du papier au terrain</div>
+                </a>
+                <a href="#post-3" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-compass text-orange-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 3</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-orange-600">Et nous, demain ?</div>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Post 1 -->
+        <article id="post-1" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="max-w-3xl mx-auto" data-aos="fade-up">
+                <div class="text-brand font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-diagram-project mr-2"></i>Étape 1 • Le cours</div>
+                <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Tout est lié : quatre thèmes, un même fil</h2>
+                <div class="post-text text-gray-600 text-lg leading-relaxed">
+                    <p class="drop-cap">
+                        Le cours « Voyage au cœur des transitions » nous a fait parcourir les grands enjeux de notre époque à travers des vidéos, des textes et des études. Quatre thèmes ont structuré ce parcours : le changement climatique, la biodiversité et sa préservation, les ressources et leur disponibilité, puis la transition juste et équitable.
+                    </p>
+                    <p class="mt-4">
+                        Chaque ressource a ouvert une porte différente. Le cours en ligne de l'UVED avec le géoscientifique Benoît Laignel nous a montré que le réchauffement se mesure déjà à l'échelle d'une région, et qu'il bouleverse le cycle de l'eau. Jean-François Ghiglione nous a appris à penser le plastique sur tout son cycle de vie, de l'extraction du pétrole aux microplastiques invisibles. Gilles Bœuf, enfin, nous a rappelé que l'humain fait partie de la biodiversité, et non l'inverse.
+                    </p>
+                    <p class="mt-4">
+                        Ce que nous retenons avant tout, c'est que ces thèmes ne se comprennent pas séparément. Le climat influence la biodiversité, qui dépend elle-même des ressources ; et aucune de ces questions ne peut se régler sans se demander qui en paie le prix. C'est le cœur de l'approche systémique étudiée en cours : regarder les relations entre les éléments plutôt que chaque élément isolé.
+                    </p>
+                    <p class="mt-4">
+                        La partie sur la transition juste et équitable nous a particulièrement fait réfléchir. Elle rappelle qu'une transition n'a de sens que si elle ne laisse personne de côté. Pour de futurs managers, la leçon est directe : une décision « verte » qui fait peser tout son coût sur les plus fragiles, salariés, habitants ou consommateurs, finit par perdre sa légitimité. Penser la transition, c'est donc aussi penser ses parties prenantes.
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Matrice -->
+        <section id="matrice" class="mb-24 md:mb-32 scroll-mt-24 bg-white p-6 md:p-10 rounded-2xl shadow-lg border border-gray-100" data-aos="zoom-in" aria-labelledby="matrice-titre">
+            <div class="text-center mb-8">
+                <h3 id="matrice-titre" class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">Nos sorties au prisme du cours</h3>
+                <p class="text-gray-500">Ce que chaque sortie nous a montré de concret sur les quatre thèmes</p>
+            </div>
+            <div class="overflow-x-auto -mx-2">
+                <table class="w-full min-w-[720px] text-sm text-left border-separate border-spacing-2">
+                    <thead>
+                        <tr>
+                            <th class="w-32"></th>
+                            <th class="bg-sky-50 text-sky-800 rounded-lg p-3"><i class="fas fa-temperature-high mr-2"></i>Climat</th>
+                            <th class="bg-emerald-50 text-emerald-800 rounded-lg p-3"><i class="fas fa-leaf mr-2"></i>Biodiversité</th>
+                            <th class="bg-amber-50 text-amber-800 rounded-lg p-3"><i class="fas fa-droplet mr-2"></i>Ressources</th>
+                            <th class="bg-rose-50 text-rose-800 rounded-lg p-3"><i class="fas fa-scale-balanced mr-2"></i>Transition juste</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-600 align-top">
+                        <tr>
+                            <th class="font-serif text-base text-gray-800 p-3"><a href="chamrousse.html" class="hover:text-brand">Chamrousse</a></th>
+                            <td class="bg-gray-50 rounded-lg p-3">Une station de moyenne montagne en première ligne, qui passe ses dameuses au carburant d'huiles de friture.</td>
+                            <td class="bg-gray-50 rounded-lg p-3">Une tourbière millénaire à protéger du piétinement, le label Flocon Vert.</td>
+                            <td class="bg-gray-50 rounded-lg p-3">De la neige de culture au strict nécessaire, une facture d'énergie multipliée par 3,6.</td>
+                            <td class="bg-gray-50 rounded-lg p-3">Une station sans subvention qui doit concilier emplois, prix et sobriété. Notre Pass VIP mise sur le covoiturage.</td>
+                        </tr>
+                        <tr>
+                            <th class="font-serif text-base text-gray-800 p-3"><a href="fete-de-la-science.html" class="hover:text-brand">Fête de la Science</a></th>
+                            <td class="bg-gray-50 rounded-lg p-3">La science pour mesurer et comprendre avant d'agir.</td>
+                            <td class="bg-gray-50 rounded-lg p-3">Moins de viande, plus de végétal et d'insectes : nos assiettes de demain.</td>
+                            <td class="bg-gray-50 rounded-lg p-3">Du sable à la puce chez STMicroelectronics, l'électricité des matériaux aux réseaux.</td>
+                            <td class="bg-gray-50 rounded-lg p-3">Des légumes plus chers de 40 % en un an : bien manger reste une question d'accès.</td>
+                        </tr>
+                        <tr>
+                            <th class="font-serif text-base text-gray-800 p-3"><a href="mastergrid.html" class="hover:text-brand">MasterGrid</a></th>
+                            <td class="bg-gray-50 rounded-lg p-3">Le SF6, environ 24 000 fois plus réchauffant que le CO<sub>2</sub>, à confiner et à remplacer.</td>
+                            <td class="bg-gray-50 rounded-lg p-3">Rénover des sites existants plutôt que d'en construire de nouveaux.</td>
+                            <td class="bg-gray-50 rounded-lg p-3">60 % du chiffre d'affaires dans la maintenance : faire durer les équipements.</td>
+                            <td class="bg-gray-50 rounded-lg p-3">Des alternants embauchés, la sécurité affichée chaque jour à l'entrée de l'atelier.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Post 2 -->
+        <article id="post-2" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <figure class="post-figure order-2 md:order-1 md:sticky md:top-28" data-aos="fade-right">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-emerald-500 transform -translate-x-4 translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/mastergrid/montage-sectionneurs.webp" data-lightbox data-caption="Chez MasterGrid : la transition se joue aussi dans les ateliers." class="block relative z-10"><img src="assets/images/mastergrid/montage-sectionneurs.webp" width="1500" height="2000" alt="Techniciens au travail dans l'atelier de MasterGrid" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Chez MasterGrid : la transition se joue aussi dans les ateliers.</span></figcaption>
+                </figure>
+                <div class="order-1 md:order-2" data-aos="fade-left">
+                    <div class="text-emerald-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-shoe-prints mr-2"></i>Étape 2 • Les sorties</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Du papier au terrain : ce que les sorties ont changé</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Sur le papier ou en vidéo, les transitions peuvent sembler lointaines. Sur le terrain, elles prennent un visage, une voix, un budget. Ce sont les sorties qui ont rendu ce cours vivant.
+                        </p>
+                        <p class="mt-4">
+                            À Chamrousse, nous avons découvert une station qui vit du climat dont elle subit les changements. Philippe nous a montré comment elle s'adapte : moins de neige de culture, des remontées mécaniques optimisées, des dameuses qui roulent au carburant d'huiles de friture. Plus que les chiffres, c'est l'état d'esprit d'une équipe soudée, qui veut sincèrement réduire son impact, qui nous a marqués, d'autant que la station, sans subvention, finance seule chacun de ses choix.
+                        </p>
+                        <p class="mt-4">
+                            La Fête de la Science nous a convaincus que la science est indispensable pour comprendre les problèmes et trouver des solutions. Des semi-conducteurs de STMicroelectronics, au cœur des technologies de demain, aux insectes goûtés à La Casemate, sans oublier une conférence sur l'innovation à Grenoble, la région s'est révélée un véritable lieu de recherche et d'idées nouvelles.
+                        </p>
+                        <p class="mt-4">
+                            MasterGrid, enfin, a bousculé nos préjugés sur l'industrie. Une entreprise qui fabrique et entretient des équipements électriques peut s'engager dans la transition : réduire l'usage du SF6, mesurer chaque année son bilan carbone, faire durer ce qu'elle produit. Même un secteur aussi technique que la haute tension peut donc évoluer.
+                        </p>
+                        <p class="mt-4">
+                            Ces trois sorties partagent un point commun : aucune transition n'y est simple. Le carburant d'huiles de friture coûte plus cher que le gasoil, l'insecte peine à convaincre nos papilles, la RSE de MasterGrid est aussi un argument financier. Loin de nous décourager, ces compromis nous ont paru plus honnêtes que les grands discours.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-emerald-50 border-l-4 border-emerald-500 rounded-r-xl p-5">
+                        <div class="text-emerald-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Notre avis sur le format est sans ambiguïté : c'est l'alternance entre le cours et le terrain qui fait sa force. Le cours nous a donné les clés pour comprendre ; les sorties nous ont montré des personnes qui s'en servent, avec leurs contraintes. L'une sans l'autre, nous n'aurions retenu que la moitié. Timoté en tire aussi une leçon de stratégie : à Chamrousse, il a été déçu d'apprendre que les grandes stations d'altitude comme Tignes ou Val Thorens ne préparent pas encore leur transition. Pour lui, ne pas anticiper un réchauffement presque certain à dix ou quinze ans est une erreur, autant économique qu'écologique.</p>
+                    </aside>
+                </div>
+            </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article id="post-3" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div data-aos="fade-right">
+                    <div class="text-orange-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-compass mr-2"></i>Étape 3 • Et après ?</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Et nous, demain ? Des métiers qui ont du sens</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Ce voyage nous concerne aussi sur le plan professionnel. Futurs managers, nous travaillerons demain dans des entreprises qui devront, elles aussi, faire leur transition. Ces rencontres nous ont donné envie de choisir des organisations engagées, qui ne se contentent pas de parler d'écologie mais changent réellement leurs pratiques. Car la transition ne sera pas seulement l'affaire des spécialistes de l'environnement : elle se jouera aussi dans les achats, la finance, le marketing ou les ressources humaines, c'est-à-dire dans nos futurs métiers.
+                        </p>
+                        <p class="mt-4">
+                            Nous en avons vu deux exemples très différents. MasterGrid montre qu'une démarche RSE structurée, avec son comité, son bilan carbone annuel et ses objectifs de décarbonation, peut devenir un avantage concurrentiel. L'équipe de Chamrousse prouve qu'on peut transformer une activité par des choix du quotidien, sans grands moyens mais avec conviction. Dans les deux cas, nous avons compris qu'il est possible d'exercer un métier qui a du sens : contribuer à la transition tout en faisant vivre une entreprise et ses équipes.
+                        </p>
+                        <p class="mt-4">
+                            Ce carnet nous a aussi appris à travailler ensemble. De l'atelier du Pass VIP à la rédaction de ces pages, chacun a apporté son regard : la connaissance de la montagne de Timoté, l'œil de Laura-Line pour les projets concrets, la curiosité scientifique de Bertille, les comptes rendus partagés de Killian, Timoté et Aubin, sans oublier la balade improvisée de Killian et Timoté sur le plateau de Chamrousse, qui nous a fait comprendre pourquoi la montagne attire tant de familles. Mis bout à bout, ces regards ont fait un carnet plus riche que la somme de nos notes.
+                        </p>
+                        <p class="mt-4">
+                            Le cours nous a donné les connaissances pour comprendre ; les sorties nous ont donné l'envie de nous investir. Nous repartons avec une conviction simple : changer les choses est possible, à condition de le faire ensemble.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-orange-50 border-l-4 border-orange-500 rounded-r-xl p-5">
+                        <div class="text-orange-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Une question nous reste en tête : la transition est-elle plus solide quand elle est rentable, comme chez MasterGrid, ou quand elle est portée par la conviction, comme à Chamrousse ? Notre réponse provisoire : elle a besoin des deux pour durer.</p>
+                    </aside>
+                </div>
+                <figure class="post-figure md:sticky md:top-28" data-aos="fade-left">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-orange-400 transform translate-x-4 -translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/IMG_1024.webp" data-lightbox data-caption="Notre affiche du Pass VIP : notre premier projet de groupe, à Chamrousse." class="block relative z-10"><img src="assets/images/IMG_1024.webp" width="1500" height="2000" alt="Notre affiche du Pass VIP" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                        <div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded text-xs font-semibold z-20 shadow">Travail d'équipe</div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Notre affiche du Pass VIP : notre premier projet de groupe, à Chamrousse.</span></figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <!-- Regards croisés -->
+        <section id="regards" class="mb-24 scroll-mt-24">
+            <div class="text-center mb-10" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-sm tracking-wide mb-2"><i class="fas fa-users mr-2"></i>Regards croisés</div>
+                <h2 class="text-3xl md:text-4xl text-gray-800 mb-3">Ce que chacun de nous retient</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Des phrases tirées de nos retours d'expérience, sortie après sortie.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <figure class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex gap-4" data-aos="fade-up">
+                    <div data-member="Timoté Leroy"></div>
+                    <div>
+                        <blockquote class="text-gray-700 italic leading-relaxed">« Chamrousse ne se contente pas de paroles : elle met réellement ses idées en pratique. »</blockquote>
+                        <figcaption class="mt-3 text-sm font-semibold text-gray-800">Timoté <span class="font-normal text-gray-500">• à propos des dameuses à l'huile de friture</span></figcaption>
+                    </div>
+                </figure>
+                <figure class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex gap-4" data-aos="fade-up" data-aos-delay="100">
+                    <div data-member="Laura-Line Maillet"></div>
+                    <div>
+                        <blockquote class="text-gray-700 italic leading-relaxed">« Une problématique concrète, qui nous a poussés à réfléchir à de nouvelles façons d'agir sur le climat à l'échelle régionale. »</blockquote>
+                        <figcaption class="mt-3 text-sm font-semibold text-gray-800">Laura-Line <span class="font-normal text-gray-500">• à propos de l'atelier Pass VIP</span></figcaption>
+                    </div>
+                </figure>
+                <figure class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex gap-4" data-aos="fade-up">
+                    <div data-member="Bertille Regnier"></div>
+                    <div>
+                        <blockquote class="text-gray-700 italic leading-relaxed">« On ne peut pas protéger ce qu'on ne comprend pas. »</blockquote>
+                        <figcaption class="mt-3 text-sm font-semibold text-gray-800">Bertille <span class="font-normal text-gray-500">• à propos de la Fête de la Science</span></figcaption>
+                    </div>
+                </figure>
+                <figure class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex gap-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex -space-x-4 flex-shrink-0">
+                        <div data-member="Killian Le Dimna"></div>
+                        <div data-member="Aubin Talvat"></div>
+                    </div>
+                    <div>
+                        <blockquote class="text-gray-700 italic leading-relaxed">« Nous mangeons environ un kilo d'insectes par an sans le savoir. Perturbant, mais finalement assez logique. »</blockquote>
+                        <figcaption class="mt-3 text-sm font-semibold text-gray-800">Killian, Aubin et Timoté <span class="font-normal text-gray-500">• à propos de la table ronde à La Casemate</span></figcaption>
+                    </div>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Citation finale -->
+        <section class="mb-16 relative overflow-hidden bg-brand-light rounded-3xl p-8 md:p-14 text-center" data-aos="zoom-in">
+            <i class="fas fa-seedling absolute -left-4 -bottom-6 text-[9rem] text-brand opacity-5" aria-hidden="true"></i>
+            <p class="relative text-2xl md:text-3xl font-serif text-brand-dark italic max-w-3xl mx-auto">« Changer les choses est possible quand on le fait ensemble. »</p>
+            <p class="relative mt-4 text-gray-600">Timoté, Laura-Line, Bertille, Aubin et Killian</p>
+        </section>
+
+        <!-- Suite du voyage -->
+        <section aria-label="Suite du voyage" data-aos="fade-up">
+            <a href="jeu.html" class="flex items-center justify-center bg-brand text-white font-semibold px-6 py-4 rounded-xl hover:bg-brand-dark transition shadow mb-6">
+                <i class="fas fa-gamepad mr-3" aria-hidden="true"></i> Tester mes connaissances sur tous les carnets
+            </a>
+            <div id="carnet-nav" data-carnet="conclusion"></div>
+        </section>
+
+    </main>
+
+    <div id="site-footer" data-tags="Approche systémique|Transition juste|Engagement professionnel"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/site.js?v=20261204j"></script>
+    <script src="js/scene3d.js?v=20261204j"></script>
+    <script src="js/schema-conclusion.js?v=20261204j"></script>
+    <script src="js/wow.js?v=20261204j"></script>
+    <script>
+        // Avatars des membres dans les « regards croisés » (données dans js/site.js)
+        document.querySelectorAll('[data-member]').forEach(slot => {
+            const m = TEAM.find(t => t.name === slot.dataset.member);
+            if (m) slot.outerHTML = avatarHTML(m, 'w-14 h-14', 'text-lg');
+        });
+        watchPhotos(document.getElementById('regards'));
+    </script>
+</body>
+</html>

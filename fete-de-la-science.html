@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnet de Voyage - Fête de la Science 2026</title>
+    <meta name="description" content="Fête de la Science 2026 à Grenoble, « Saveurs savantes » : table ronde à La Casemate sur l'alimentation de demain et visite du Parvis des sciences.">
+    <meta property="og:title" content="Fête de la Science 2026 : la science passe à table">
+    <meta property="og:description" content="Carnet de voyage : table ronde à La Casemate et Parvis des sciences, Grenoble, octobre 2026.">
+    <meta property="og:image" content="assets/images/fds/table-ronde-1.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+    <script>try { if (localStorage.getItem('carnet-theme') === 'nuit') document.documentElement.classList.add('nuit'); } catch (e) {}</script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="preload" as="image" href="assets/images/hero/table-ronde-1-800.webp" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/images/hero/table-ronde-1.webp" media="(min-width: 768px)" fetchpriority="high">
+    <!-- Image d'en-tête : version légère sur téléphone -->
+    <style>.hero-src { background-image: url('assets/images/hero/table-ronde-1-800.webp'); } @media (min-width: 768px) { .hero-src { background-image: url('assets/images/hero/table-ronde-1.webp'); } }</style>
+    <link rel="stylesheet" href="css/style.css?v=20261204j">
+    <link rel="stylesheet" href="css/tailwind.css?v=20261204j">
+</head>
+<body class="antialiased flex flex-col min-h-screen" data-page="carnets">
+
+    <div id="reading-progress" aria-hidden="true"></div>
+    <div id="site-header"></div>
+
+    <!-- Hero Section -->
+    <header data-fx="molecules" class="parallax overflow-hidden h-[85vh] min-h-[520px] flex items-center justify-center relative">
+        <div class="hero-bg" aria-hidden="true"><div class="hero-bg-img hero-src"></div></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/55 to-black/70"></div>
+        <div class="relative z-10 text-center px-4" data-aos="fade-up" data-aos-duration="1500">
+            <span class="text-white text-sm uppercase tracking-widest font-semibold mb-4 block">Carnet de Voyage • Grenoble • Octobre 2026</span>
+            <h1 class="text-4xl sm:text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">Fête de la Science :<br>la science<br>passe à table</h1>
+            <p class="text-lg md:text-xl text-gray-200 max-w-2xl mx-auto mb-10 font-light">« Saveurs savantes » : de nos assiettes aux laboratoires grenoblois, ce que la science dit de notre alimentation et de notre territoire.</p>
+            <a href="#sommaire" class="inline-block bg-white text-gray-900 font-semibold px-8 py-3 rounded-full hover:bg-gray-100 transition-colors shadow-lg">
+                Commencer le voyage <i class="fas fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce" aria-hidden="true">
+            <i class="fas fa-chevron-down text-white text-2xl"></i>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-4 py-16 w-full flex-grow">
+
+        <!-- Schéma 3D interactif : mis en avant, en premier dans le carnet -->
+        <section id="schema-3d" class="mb-16 md:mb-24 scroll-mt-24">
+            <div class="text-center mb-8" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-sm tracking-wide mb-2"><i class="fas fa-cube mr-2"></i>Schéma interactif 3D</div>
+                <h2 class="text-3xl md:text-4xl text-gray-800 mb-3">Le Parvis des sciences, stand par stand</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">Six stands qui nous ont marqués, reconstitués en 3D. Faites tourner le Parvis et cliquez sur les numéros pour revivre chaque expérience.</p>
+            </div>
+            <div id="scene" class="grid lg:grid-cols-3 gap-6 items-start">
+                <div class="lg:col-span-2">
+                    <div data-scene-stage class="scene-stage h-[380px] sm:h-[460px] md:h-[540px] rounded-2xl shadow-lg border border-gray-100 bg-gradient-to-b from-slate-100 to-slate-200">
+                        <div data-scene-toolbar class="absolute top-3 left-3 right-3 z-10 flex flex-wrap gap-2"></div>
+                        <p class="absolute bottom-3 left-3 z-10 text-xs text-gray-500 bg-white/80 rounded-full px-3 py-1 pointer-events-none"><i class="fas fa-hand-pointer mr-1" aria-hidden="true"></i>Glissez pour tourner, pincez ou utilisez la molette pour zoomer</p>
+                    </div>
+                    <div data-scene-below class="mt-4 space-y-3"></div>
+                    <p class="mt-3 text-xs text-gray-400 italic">Disposition imaginée : les stands sont regroupés ici pour la lisibilité et ne reproduisent pas le plan réel du Parvis des sciences.</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-4">
+                    <h3 class="text-xs uppercase tracking-widest font-bold text-gray-500 mb-2 px-2">Points à explorer</h3>
+                    <ol data-scene-list class="space-y-1 mb-4"></ol>
+                    <div data-scene-detail class="hidden border-t border-gray-100 pt-4 px-2" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Introduction -->
+        <section class="text-center mb-16" data-aos="fade-in">
+            <i class="fas fa-quote-left text-4xl text-gray-300 mb-4"></i>
+            <p class="text-xl md:text-2xl font-serif text-gray-600 italic max-w-3xl mx-auto">
+                « Le consommateur n'achète pas des insectes : il achète un biscuit plus durable. »
+            </p>
+        </section>
+
+        <!-- Infos de la sortie -->
+        <section class="mb-16 flex flex-wrap justify-center gap-3 text-sm" data-aos="fade-up">
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-calendar-day text-brand mr-2"></i>Fête de la science : 2 au 12 octobre 2026</span>
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-utensils text-brand mr-2"></i>Thème national : « Saveurs savantes »</span>
+            <span class="inline-flex items-center bg-white border border-gray-200 rounded-full px-4 py-2 shadow-sm"><i class="fas fa-location-dot text-brand mr-2"></i>La Casemate & Maison Minatec, Grenoble</span>
+        </section>
+
+        <!-- Sommaire -->
+        <nav id="sommaire" class="mb-24 scroll-mt-24" aria-label="Sommaire du carnet" data-aos="fade-up">
+            <h2 class="text-center text-xs uppercase tracking-widest font-sans font-bold text-gray-500 mb-6">Les quatre étapes du carnet</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="#post-1" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-flask text-brand text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 1</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-brand">Saveurs savantes</div>
+                </a>
+                <a href="#post-2" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-mobile-screen text-rose-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 2</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-rose-600">Assiettes sous influence</div>
+                </a>
+                <a href="#post-3" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-cookie-bite text-amber-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 3</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-amber-600">Insectes au menu</div>
+                </a>
+                <a href="#post-4" class="group bg-white rounded-xl p-4 shadow-sm border border-gray-100 hover:shadow-md hover:-translate-y-1 transition">
+                    <i class="fas fa-robot text-teal-600 text-xl mb-2"></i>
+                    <div class="text-xs font-bold uppercase text-gray-500">Étape 4</div>
+                    <div class="step-label font-semibold text-gray-800 group-hover:text-teal-600">Parvis des sciences</div>
+                </a>
+            </div>
+        </nav>
+
+        <!-- Post 1 -->
+        <article id="post-1" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div data-aos="fade-right">
+                    <div class="text-brand font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-flask mr-2"></i>Étape 1 • Le contexte</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Saveurs savantes : quand la science se met à table</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Chaque automne, la Fête de la science ouvre au grand public les laboratoires, les entreprises et les lieux de culture scientifique. En 2026, elle s'est tenue du 2 au 12 octobre autour d'un thème national particulièrement concret : « Saveurs savantes ». L'idée est d'explorer les liens entre sciences, cuisine, goût et alimentation, un sujet qui nous concerne tous, trois fois par jour.
+                        </p>
+                        <p class="mt-4">
+                            À Grenoble, nous avons suivi deux temps forts de cette édition. Le premier est une soirée-débat organisée le jeudi 8 octobre à La Casemate, le centre de culture scientifique de la ville : « Interrogeons les assiettes d'aujourd'hui et goûtons celles de demain ». Le second est le Parvis des sciences, installé à la Maison Minatec, au cœur du campus d'innovation GIANT. Du 6 au 9 octobre, il accueille scolaires et étudiants, avant une journée familiale gratuite le samedi 10 octobre. Plus de cinquante stands y sont animés par les acteurs de l'écosystème grenoblois : CEA, CNRS, Université Grenoble Alpes, Grenoble INP, ESRF, ILL, EMBL, des industriels comme STMicroelectronics et notre propre école, Grenoble École de Management.
+                        </p>
+                        <p class="mt-4">
+                            Ce double format nous a permis de voir la science sous deux angles complémentaires : d'un côté, la technologie que l'on manipule ; de l'autre, les questions de société que l'on débat. Pour des étudiants en management, l'expérience est précieuse. Elle montre comment un territoire met en scène son excellence scientifique pour la rendre accessible, et comment la recherche s'empare d'un objet aussi ordinaire que notre assiette pour en révéler les enjeux économiques, sanitaires et environnementaux.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-indigo-50 border-l-4 border-brand rounded-r-xl p-5">
+                        <div class="text-brand font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Pour Bertille, la science est le point de départ de toute démarche durable, car « on ne peut pas protéger ce qu'on ne comprend pas ». Ce sont les mesures des scientifiques qui révèlent le réchauffement ou l'état de l'eau, et ce sont elles qui permettent de vérifier qu'une action est vraiment efficace, plutôt que de choisir à l'instinct. Mais la science ne suffit pas seule : encore faut-il que des acteurs s'en emparent, comme l'équipe de Chamrousse qui a fait appel à des scientifiques pour des canons à neige plus sobres.</p>
+                    </aside>
+                </div>
+                <figure class="post-figure md:sticky md:top-28" data-aos="fade-left">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-brand transform translate-x-4 translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/fds/table-ronde-1.webp" data-lightbox data-caption="La table ronde à La Casemate, le 8 octobre 2026." class="block relative z-10"><img src="assets/images/fds/table-ronde-1.webp" width="1170" height="1560" alt="Table ronde de la Fête de la science à La Casemate" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                        <div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded text-xs font-semibold z-20 shadow">La Casemate, 8 octobre</div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>La table ronde à La Casemate, le 8 octobre 2026.</span></figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article id="post-2" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <figure class="post-figure order-2 md:order-1 md:sticky md:top-28" data-aos="fade-right">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-rose-500 transform -translate-x-4 translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/fds/table-ronde-3.webp" data-lightbox data-caption="Les intervenants face au public, à La Casemate." class="block relative z-10"><img src="assets/images/fds/table-ronde-3.webp" width="1170" height="1560" alt="Les intervenants de la table ronde face au public" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Les intervenants face au public, à La Casemate.</span></figcaption>
+                </figure>
+                <div class="order-1 md:order-2" data-aos="fade-left">
+                    <div class="text-rose-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-mobile-screen mr-2"></i>Étape 2 • Comportement du consommateur</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Nos assiettes sous influence</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            À La Casemate, quatre intervenants aux profils complémentaires ont croisé leurs regards : Pimprenelle Calemard, agronome au Bar Radis ; Christophe Moinard, professeur des universités et directeur de la structure de recherche SIGN ; Agnès Helme-Guizon, professeure à Grenoble IAE-INP et chercheuse au CERAG ; et Aurélie Campagne, maîtresse de conférences au LPNC. Chacun s'est présenté à l'aide d'un objet, avant d'ouvrir la discussion.
+                        </p>
+                        <p class="mt-4">
+                            Premier constat : nous passons de moins en moins de temps à cuisiner. Un chiffre illustre l'écart entre savoir et agir : selon les intervenants, 99 % de la population connaît le message « 5 fruits et légumes par jour », mais seulement 13 % l'applique. La hausse du coût de la vie, avec des légumes dont le prix aurait augmenté de 40 % en un an, complique encore l'accès à une alimentation de qualité.
+                        </p>
+                        <p class="mt-4">
+                            Les réseaux sociaux ajoutent une pression nouvelle. Les influenceurs « healthy » se multiplient et poussent certains jeunes à tout contrôler (calories, graisses, glucides), au risque de troubles comme l'anorexie ou l'orthorexie, l'obsession de manger « sain », avec des effets jusque sur l'estime de soi. Les jeunes y sont particulièrement exposés, sous l'effet des habitudes comme de facteurs sociaux et économiques. Les intervenants ont rappelé une évidence trop souvent oubliée : le corps a besoin de calories. Ils ont aussi évoqué l'intelligence artificielle, qui commence à orienter nos choix alimentaires, pour le meilleur comme pour le pire. Pour un étudiant en management, ces échanges résonnent avec les cours de comportement du consommateur : un message connu de presque tous ne suffit pas à changer les pratiques, quand des prescripteurs informels orientent fortement les choix.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-rose-50 border-l-4 border-rose-500 rounded-r-xl p-5">
+                        <div class="text-rose-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Nous avons apprécié que les experts parlent sans détour de la pression que les jeunes se mettent à table et de ses effets sur la santé mentale. Leur insistance sur le plaisir de manger sans culpabiliser met en lumière un problème bien actuel : les faux influenceurs « healthy » faussent la réalité.</p>
+                    </aside>
+                </div>
+            </div>
+        </article>
+
+        <!-- Chiffres clés -->
+        <section class="mb-24 md:mb-32 bg-white p-6 md:p-10 rounded-2xl shadow-lg border border-gray-100" data-aos="zoom-in">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-2">Ce que nous avons retenu, en chiffres</h3>
+                <p class="text-gray-500">Chiffres cités par les intervenants et affichés sur les stands</p>
+            </div>
+
+            <div class="mb-10">
+                <h4 class="text-lg font-bold text-gray-800 mb-1">« 5 fruits et légumes par jour » : savoir n'est pas faire</h4>
+                <p class="text-sm text-gray-500 mb-4">Part de la population, selon les intervenants de la table ronde</p>
+                <div class="space-y-3">
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold text-gray-700 mb-1"><span>Connaît le message</span><span>99 %</span></div>
+                        <div class="h-4 rounded-full bg-gray-100 overflow-hidden"><div class="bar-fill h-4 rounded-full bg-brand" data-width="99" style="width:99%"></div></div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between text-sm font-semibold text-gray-700 mb-1"><span>L'applique réellement</span><span>13 %</span></div>
+                        <div class="h-4 rounded-full bg-gray-100 overflow-hidden"><div class="bar-fill h-4 rounded-full bg-rose-500" data-width="13" style="width:13%"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="rounded-xl bg-amber-50 p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-amber-700 font-serif">≈ 1 kg</div>
+                    <div class="text-sm text-gray-600 mt-1">d'insectes avalés sans le savoir chaque année</div>
+                </div>
+                <div class="rounded-xl bg-rose-50 p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-rose-700 font-serif">+40 %</div>
+                    <div class="text-sm text-gray-600 mt-1">sur le prix des légumes en un an, selon les intervenants</div>
+                </div>
+                <div class="rounded-xl bg-teal-50 p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-teal-700 font-serif"><span data-count="548">548</span> TWh</div>
+                    <div class="text-sm text-gray-600 mt-1">d'électricité produite en France en 2024 (410 TWh consommés)</div>
+                </div>
+                <div class="rounded-xl bg-brand-light p-5 text-center">
+                    <div class="text-3xl md:text-4xl font-bold text-brand font-serif"><span data-count="50">50</span>+</div>
+                    <div class="text-sm text-gray-600 mt-1">stands au Parvis des sciences</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Post 3 -->
+        <article id="post-3" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <div data-aos="fade-right">
+                    <div class="text-amber-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-cookie-bite mr-2"></i>Étape 3 • Innovation & adoption</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Des insectes au menu : le goût de demain ?</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            La soirée ne s'est pas jouée qu'en paroles : elle s'est aussi jouée en bouche. Les intervenants nous ont fait goûter de nouvelles sources de protéines, à commencer par des insectes, puis des préparations plus familières qui en contiennent, comme des cookies et une pâte à tartiner. Déroutante au premier abord, l'expérience change le regard : intégré à un produit connu, l'insecte devient un ingrédient comme un autre. Pour notre part, nous étions d'abord intrigués, puis agréablement surpris par le goût des cookies et de la pâte à tartiner.
+                        </p>
+                        <p class="mt-4">
+                            Pour les experts, l'alimentation de demain reposera sur plus de légumes, moins de viande, davantage d'insectes et une diversification des sources de protéines. Agnès Helme-Guizon fait d'ailleurs du cookie à la farine d'insectes l'emblème de ses recherches : il réduit l'impact environnemental par rapport à la farine de blé tout en apportant davantage de protéines. Une anecdote a marqué la salle : selon les intervenants, nous ingérons déjà involontairement environ un kilo d'insectes par an, dans la farine, dans le vin, voire en dormant.
+                        </p>
+                        <p class="mt-4">
+                            C'est là que la dégustation prend tout son sens d'un point de vue marketing. Face à une innovation qui suscite le dégoût, les arguments rationnels ne suffisent pas. Faire goûter réduit le risque perçu et aide à dépasser la néophobie alimentaire, cette méfiance spontanée envers les aliments inconnus. Passer par un produit familier abaisse encore la barrière à l'adoption : le consommateur n'achète pas des insectes, il achète un biscuit plus durable. On retrouve une logique classique de diffusion de l'innovation : les curieux goûtent les premiers et ouvrent la voie, avant que le produit ne se banalise.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-amber-50 border-l-4 border-amber-500 rounded-r-xl p-5">
+                        <div class="text-amber-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Le kilo d'insectes avalé sans le savoir nous a d'abord perturbés, avant de nous paraître assez logique. À nos yeux, la question n'est plus de savoir si l'insecte se mange, mais si son prix et son image lui permettront de passer de la curiosité à l'assiette du quotidien.</p>
+                    </aside>
+                </div>
+                <figure class="post-figure md:sticky md:top-28" data-aos="fade-left">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-amber-400 transform translate-x-4 -translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/fds/degustation-insectes.webp" data-lightbox data-caption="Des insectes à goûter : la protéine de demain ?" class="block relative z-10"><img src="assets/images/fds/degustation-insectes.webp" width="1170" height="1560" alt="Dégustation d'insectes lors de la table ronde" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                        <div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded text-xs font-semibold z-20 shadow">Dégustation d'insectes</div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Des insectes à goûter : la protéine de demain ?</span></figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <!-- Post 4 -->
+        <article id="post-4" class="mb-24 md:mb-32 scroll-mt-24">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <figure class="post-figure order-2 md:order-1 md:sticky md:top-28" data-aos="fade-right">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-teal-500 transform -translate-x-4 -translate-y-4 rounded-lg opacity-20"></div>
+                        <a href="assets/images/fds/cobot-1.webp" data-lightbox data-caption="Un bras robotisé collaboratif sur un stand du Parvis des sciences." class="block relative z-10"><img src="assets/images/fds/cobot-1.webp" width="1080" height="1440" alt="Bras robotisé collaboratif présenté au Parvis des sciences" class="relative z-10 rounded-lg shadow-xl w-full object-cover h-80 sm:h-96 md:h-[500px]" loading="lazy"></a>
+                        <div class="absolute top-4 left-4 bg-teal-100 text-teal-800 px-3 py-1 rounded text-xs font-bold z-20 shadow flex items-center">
+                            <i class="fas fa-location-dot mr-2"></i> Maison Minatec
+                        </div>
+                    </div>
+                    <figcaption class="mt-6 text-sm text-gray-500 italic flex items-start gap-2"><i class="fas fa-camera mt-1 text-gray-400" aria-hidden="true"></i><span>Un bras robotisé collaboratif sur un stand du Parvis des sciences.</span></figcaption>
+                </figure>
+                <div class="order-1 md:order-2" data-aos="fade-left">
+                    <div class="text-teal-600 font-bold tracking-wide uppercase text-sm mb-2"><i class="fas fa-robot mr-2"></i>Étape 4 • Écosystème d'innovation</div>
+                    <h2 class="text-3xl md:text-4xl mb-6 text-gray-800">Au Parvis des sciences, la recherche à portée de main</h2>
+                    <div class="post-text text-gray-600 text-lg leading-relaxed">
+                        <p class="drop-cap">
+                            Changement de décor à la Maison Minatec. Le Parvis des sciences rassemble les laboratoires, organismes de recherche et entreprises de l'écosystème grenoblois autour de stands ludiques et d'expériences à réaliser soi-même. Nous y avons découvert la science dans tous ses états, bien au-delà de l'alimentation.
+                        </p>
+                        <p class="mt-4">
+                            Chez STMicroelectronics, des plaquettes de silicium racontent le passage du sable à la puce électronique, présente dans nos téléphones, nos voitures et nos ordinateurs : ce n'est pas un hasard si ce fabricant de semi-conducteurs est implanté dans une région réputée pour ses micro et nanotechnologies. Un bras robotisé collaboratif retire et replace des bouchons sur des contenants. Le geste paraît banal, mais il exige de répéter exactement le même mouvement, au bon endroit et avec la bonne force : c'est ainsi que l'on ferme des flacons à la chaîne dans les usines. Le laboratoire de génie électrique de Grenoble (G2Elab) présente l'électricité « des matériaux aux réseaux » : 548 TWh produits en France en 2024, pour 410 TWh consommés. Ailleurs, une caméra thermique rend visible la chaleur de nos corps, une maquette du synchrotron européen (ESRF) dévoile l'un des grands instruments de la ville, et un générateur électrostatique fait se dresser les cheveux des visiteurs : chargés de la même électricité, ils se repoussent, exactement comme lors de la petite décharge ressentie en touchant une poignée de porte après avoir marché sur une moquette. Des stands sur l'alimentation de demain rappellent le fil rouge de cette édition.
+                        </p>
+                        <p class="mt-4">
+                            Avec un regard de futurs managers, le Parvis illustre le fonctionnement d'un écosystème d'innovation : universités, organismes de recherche et industriels, réunis sur un même campus, mutualisent leurs moyens pour rendre la science visible. L'enjeu dépasse la vulgarisation : susciter des vocations chez les élèves, c'est préparer les talents dont ce territoire de haute technologie aura besoin demain.
+                        </p>
+                    </div>
+                    <aside class="mt-6 bg-teal-50 border-l-4 border-teal-500 rounded-r-xl p-5">
+                        <div class="text-teal-700 font-bold uppercase text-xs tracking-wide mb-2"><i class="fas fa-comment-dots mr-2"></i>Notre regard</div>
+                        <p class="text-gray-700 leading-relaxed">Les intervenants, passionnés, savaient adapter leur discours aux plus petits comme aux plus grands, dans une ambiance très familiale. Voir des chercheurs et des ingénieurs prendre le temps d'expliquer leur métier rend la science concrète : c'est sans doute la meilleure vitrine qu'un écosystème d'innovation puisse s'offrir. Bertille a particulièrement aimé cette approche : on voit, on touche et on comprend, au lieu de simplement lire des explications.</p>
+                    </aside>
+                </div>
+            </div>
+        </article>
+
+        <!-- Avant / après -->
+        <section class="mb-24 md:mb-32" aria-labelledby="avant-apres-titre">
+            <div class="text-center mb-8" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-xs tracking-widest mb-2"><i class="fas fa-arrows-rotate mr-2" aria-hidden="true"></i>Notre regard a changé</div>
+                <h3 id="avant-apres-titre" class="text-2xl md:text-3xl font-bold text-gray-800">Avant / après la visite</h3>
+            </div>
+            <div class="avant-apres" data-reveal-pair>
+                <div class="aa-card aa-avant">
+                    <div class="aa-label"><i class="fas fa-cloud mr-2" aria-hidden="true"></i>Avant, nous pensions</div>
+                    <p>« Manger des insectes ? Une curiosité plutôt rebutante, réservée aux émissions de survie. »</p>
+                </div>
+                <div class="aa-arrow" aria-hidden="true"><i class="fas fa-arrow-right"></i></div>
+                <div class="aa-card aa-apres">
+                    <div class="aa-label"><i class="fas fa-lightbulb mr-2" aria-hidden="true"></i>Après, nous savons</div>
+                    <p>Dans un cookie ou une pâte à tartiner, l'insecte devient un ingrédient comme un autre. Et nous en avalons déjà environ un kilo par an sans le savoir.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galerie -->
+        <section id="galerie" class="mb-24 scroll-mt-24">
+            <div class="text-center mb-10" data-aos="fade-up">
+                <div class="text-brand font-bold uppercase text-sm tracking-wide mb-2"><i class="fas fa-camera mr-2"></i>Carnet photo</div>
+                <h2 class="text-3xl md:text-4xl text-gray-800 mb-3">La Fête de la Science en images</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">De la table ronde aux stands du Parvis. Cliquez sur une photo pour l'agrandir.</p>
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-800 mb-4"><i class="fas fa-utensils text-rose-600 mr-2"></i>La table ronde à La Casemate</h3>
+            <div class="columns-2 md:columns-3 gap-4 mb-12">
+                <a href="assets/images/fds/table-ronde-1.webp" data-lightbox data-caption="La table ronde « Interrogeons les assiettes d'aujourd'hui et goûtons celles de demain »" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/table-ronde-1.webp" width="480" height="640" alt="La table ronde à La Casemate" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/fds/table-ronde-2.webp" data-lightbox data-caption="Le public de la table ronde" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/table-ronde-2.webp" width="480" height="640" alt="Le public de la table ronde" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/fds/degustation-insectes.webp" data-lightbox data-caption="Dégustation d'insectes, nouvelle source de protéines" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/degustation-insectes.webp" width="480" height="640" alt="Dégustation d'insectes" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/fds/table-ronde-3.webp" data-lightbox data-caption="Les intervenants face au public" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/table-ronde-3.webp" width="480" height="640" alt="Les intervenants face au public" class="w-full" loading="lazy">
+                </a>
+            </div>
+
+            <h3 class="text-xl font-bold text-gray-800 mb-4"><i class="fas fa-robot text-teal-600 mr-2"></i>Les stands du Parvis des sciences</h3>
+            <div class="columns-2 md:columns-3 gap-4">
+                <a href="assets/images/fds/stmicro-wafers.webp" data-lightbox data-caption="STMicroelectronics : du sable à la puce" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/stmicro-wafers.webp" width="480" height="640" alt="Plaquettes de silicium sur le stand STMicroelectronics" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/fds/cobot-2.webp" data-lightbox data-caption="Un bras robotisé collaboratif en démonstration" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/cobot-2.webp" width="480" height="640" alt="Bras robotisé collaboratif" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/fds/camera-thermique-1.webp" data-lightbox data-caption="Voir l'invisible : la chaleur, grâce à une caméra thermique" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/camera-thermique-1.webp" width="480" height="640" alt="Image d'une caméra thermique" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/fds/g2elab-2.webp" data-lightbox data-caption="G2Elab : l'électricité, des matériaux aux réseaux" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/g2elab-2.webp" width="480" height="640" alt="Stand du G2Elab sur l'électricité" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/fds/maquette-synchrotron.webp" data-lightbox data-caption="Maquette du synchrotron européen (ESRF)" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/maquette-synchrotron.webp" width="480" height="640" alt="Maquette du synchrotron européen" class="w-full" loading="lazy">
+                </a>
+                <a href="assets/images/fds/electrostatique-1.webp" data-lightbox data-caption="L'électricité statique fait dresser les cheveux" class="gallery-item block mb-4 break-inside-avoid rounded-xl overflow-hidden shadow-md bg-gray-100">
+                    <img src="assets/images/fds/thumbs/electrostatique-1.webp" width="480" height="640" alt="Expérience d'électricité statique" class="w-full" loading="lazy">
+                </a>
+            </div>
+        </section>
+
+        <!-- Sources -->
+        <section class="mb-16 bg-gray-50 border border-gray-200 rounded-2xl p-6 text-sm text-gray-600" data-aos="fade-up">
+            <h3 class="text-lg font-bold text-gray-800 mb-3"><i class="fas fa-link mr-2 text-gray-400"></i>Sources</h3>
+            <p class="mb-3">Ce carnet s'appuie sur nos retours d'expérience, complétés par les pages officielles des événements :</p>
+            <ul class="space-y-1 list-disc pl-5">
+                <li><a class="text-brand hover:underline" href="https://www.fetedelascience.fr/parvis-des-sciences-2026" target="_blank" rel="noopener">Fête de la science : Parvis des sciences 2026</a></li>
+                <li><a class="text-brand hover:underline" href="https://parvis-des-sciences.com/" target="_blank" rel="noopener">Parvis des Sciences, édition 2026</a></li>
+                <li><a class="text-brand hover:underline" href="https://pait-transition-alimentaire.org/evenement-mta/interrogeons-les-assiettes-daujourdhui-et-goutons-celles-de-demain/" target="_blank" rel="noopener">« Interrogeons les assiettes d'aujourd'hui et goûtons celles de demain »</a></li>
+                <li><a class="text-brand hover:underline" href="https://www.echosciences-grenoble.fr/communautes/fete-de-la-science-en-isere/articles/appetit-de-sciences-5-questions-a-agnes-helme-guizon" target="_blank" rel="noopener">Echosciences Grenoble : 5 questions à Agnès Helme-Guizon</a></li>
+            </ul>
+        </section>
+
+        <!-- Suite du voyage -->
+        <section aria-label="Suite du voyage" data-aos="fade-up">
+            <a href="jeu.html?station=fds" class="flex items-center justify-center bg-brand text-white font-semibold px-6 py-4 rounded-xl hover:bg-brand-dark transition shadow mb-6">
+                <i class="fas fa-gamepad mr-3" aria-hidden="true"></i> Tester mes connaissances sur la Fête de la Science
+            </a>
+            <div id="carnet-nav" data-carnet="fds"></div>
+        </section>
+
+    </main>
+
+    <div id="site-footer" data-tags="Comportement du consommateur|Adoption de l'innovation|Écosystème d'innovation"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/site.js?v=20261204j"></script>
+    <script src="js/wow.js?v=20261204j"></script>
+    <script>
+        // Animation des barres et compteurs quand ils apparaissent à l'écran
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if ('IntersectionObserver' in window && !reduce) {
+            document.querySelectorAll('.bar-fill').forEach(bar => {
+                bar.style.width = '0%';
+                bar.style.transition = 'width 1.2s ease-out';
+            });
+            const countUp = el => {
+                const target = Number(el.dataset.count);
+                const start = performance.now();
+                const step = now => {
+                    const p = Math.min((now - start) / 1200, 1);
+                    el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString('fr-FR');
+                    if (p < 1) requestAnimationFrame(step);
+                };
+                requestAnimationFrame(step);
+            };
+            const io = new IntersectionObserver(entries => entries.forEach(e => {
+                if (!e.isIntersecting) return;
+                if (e.target.classList.contains('bar-fill')) e.target.style.width = e.target.dataset.width + '%';
+                else countUp(e.target);
+                io.unobserve(e.target);
+            }), { threshold: 0.5 });
+            document.querySelectorAll('.bar-fill, [data-count]').forEach(el => io.observe(el));
+        }
+    </script>
+    <script src="js/scene3d.js?v=20261204j"></script>
+    <script src="js/schema-fds.js?v=20261204j"></script>
+</body>
+</html>
